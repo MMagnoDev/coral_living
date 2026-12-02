@@ -298,25 +298,53 @@
     <div class="container">
       <div class="footer__top">
         <div class="footer__cta-col" data-reveal="fade-up">
-          <span class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>CONTACTO</span>
-          <p class="footer__lead">Conte-nos o que procura, o que imagina e o que precisa de esclarecer. O primeiro passo é conhecermo-nos.</p>
+          <span class="eyebrow eyebrow--light">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span data-i18n="footer.eyebrow">GET IN TOUCH</span>
+          </span>
+          <p class="footer__lead" data-i18n="footer.lead">
+            Tell us what you are looking for, what you envision, and what you need
+            to clarify. The first step is getting to know each other.
+          </p>
           <div class="footer__cta-actions">
             <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conversa Inicial">
-              <span>Fale connosco</span>
+              <span data-i18n="cta.getInTouch">Get in touch!</span>
               <span class="pill-btn__circle" aria-hidden="true">→</span>
             </button>
           </div>
+          <div class="footer__socials" aria-label="Social Media">
+            <a href="#footer" class="social-dot" aria-label="Instagram">IG</a>
+            <a href="#footer" class="social-dot" aria-label="LinkedIn">IN</a>
+            <a href="#footer" class="social-dot" aria-label="WhatsApp">WA</a>
+            <a href="mailto:ola@coralportugal.pt" class="social-dot" aria-label="Email">@</a>
+          </div>
         </div>
+
         <div class="footer__info-grid" data-reveal="fade-up" data-delay="120">
-          <div class="footer-info-block"><span class="footer-info-block__label">TERRITÓRIO</span><p class="footer-info-block__value">Cascais &amp; Lisboa<br />Portugal</p></div>
-          <div class="footer-info-block"><span class="footer-info-block__label">CONTACTO DIRETO</span><p class="footer-info-block__value"><a href="mailto:ola@coralportugal.pt">ola@coralportugal.pt</a><br /><a href="tel:+351210000000">+351 210 000 000</a></p></div>
-          <div class="footer-info-block"><span class="footer-info-block__label">ATENDIMENTO</span><p class="footer-info-block__value">Segunda a Sexta</p></div>
-          <div class="footer-info-block"><span class="footer-info-block__label">HORÁRIO</span><p class="footer-info-block__value">09:00 às 19:00</p></div>
-        </div>
-      </div>
+          <div class="footer-info-block">
+            <span class="footer-info-block__label" data-i18n="footer.territoryLabel">TERRITORY</span>
+            <p class="footer-info-block__value">Cascais &amp; Lisboa<br />Portugal</p>
+          </div>
+          <div class="footer-info-block">
+            <span class="footer-info-block__label" data-i18n="footer.contactLabel">DIRECT CONTACT</span>
+            <p class="footer-info-block__value">
+              <a href="mailto:ola@coralportugal.pt">ola@coralportugal.pt</a><br />
+              <a href="tel:+351210000000">+351 210 000 000</a>
+            </p>
+          </div>
+          <div class="footer-info-block">
+            <span class="footer-info-block__label" data-i18n="footer.hoursLabel">AVAILABILITY</span>
+            <p class="footer-info-block__value" data-i18n="footer.daysValue">Monday to Friday</p>
+          </div>
+          <div class="footer-info-block">
+            <span class="footer-info-block__label" data-i18n="footer.scheduleLabel">HOURS</span>
+            <p class="footer-info-block__value">09:00 – 19:00</p>
+          </div>
+        </div>      </div>
+
       <div class="footer__bottom">
         <a href="index.html" class="brand brand--footer" aria-label="Coral Living Início"><img src="assets/images/brand/logo.webp" alt="Coral Living" class="brand__logo brand__logo--footer" /></a>
-        <p class="footer__copyright">© 2026 Coral. Todos os direitos reservados.</p>
+        <p class="footer__copyright" data-i18n="footer.copyright">© 2026 Coral. All rights reserved.</p>
         <nav class="footer__nav" aria-label="Footer Navigation">
           <a href="index.html" data-i18n="nav.home">Home</a>
           <a href="a-coral.html" data-i18n="nav.about">About Us</a>
@@ -328,32 +356,50 @@
     </div>
   </footer>
 
-  <div class="sanctuary-modal" id="sanctuaryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="sanctuary-modal" id="sanctuaryModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
     <div class="sanctuary-modal__backdrop" data-close-modal></div>
     <div class="sanctuary-modal__dialog">
-      <button type="button" class="sanctuary-modal__close" data-close-modal aria-label="Fechar janela">✕</button>
-      <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>CORAL · CASCAIS &amp; LISBOA</span>
-      <h3 class="sanctuary-modal__title" id="modalTitle">O primeiro passo é <em>conhecermo-nos.</em></h3>
-      <p class="sanctuary-modal__desc">Conte-nos o que procura, o que imagina e o que precisa de esclarecer. A Anne e a Constança respondem pessoalmente.</p>
+      <button type="button" class="sanctuary-modal__close" data-close-modal aria-label="Close">✕</button>
+      <span class="eyebrow">
+        <span class="eyebrow__dot" aria-hidden="true"></span>
+        <span data-i18n="modal.eyebrow">CORAL · INTERNATIONAL CONSULTANCY</span>
+      </span>
+      <h3 class="sanctuary-modal__title" id="modalTitle" data-i18n-html="modal.title">
+        The first step is <em>getting to know each other.</em>
+      </h3>
+      <p class="sanctuary-modal__desc" data-i18n="modal.desc">
+        Tell us what you are looking for, what you envision, and what you need
+        to clarify. Anne and Constança reply personally.
+      </p>
       <form class="sanctuary-form" id="sanctuaryForm">
-        <div class="sanctuary-form__field"><label for="guestName">Nome completo</label><input type="text" id="guestName" name="guestName" placeholder="Mariana Silva" required /></div>
-        <div class="sanctuary-form__field"><label for="guestEmail">Endereço de email</label><input type="email" id="guestEmail" name="guestEmail" placeholder="mariana@exemplo.pt" required /></div>
         <div class="sanctuary-form__field">
-          <label for="guestRitual">Em que etapa podemos ajudar?</label>
+          <label for="guestName" data-i18n="modal.nameLabel">Full name</label>
+          <input type="text" id="guestName" name="guestName" placeholder="Mariana Silva" required />
+        </div>
+        <div class="sanctuary-form__field">
+          <label for="guestEmail" data-i18n="modal.emailLabel">Email address</label>
+          <input type="email" id="guestEmail" name="guestEmail" placeholder="mariana@example.com" required />
+        </div>
+        <div class="sanctuary-form__field">
+          <label for="guestRitual" data-i18n="modal.topicLabel">How can we help?</label>
           <select id="guestRitual" name="guestRitual">
-            <option value="Conversa Inicial">Conversa Inicial</option>
-            <option value="Relocation">Relocation</option>
-            <option value="Compra">Compra</option>
-            <option value="Venda">Venda</option>
-            <option value="Arrendamento">Arrendamento</option>
-            <option value="Investimento">Investimento</option>
-            <option value="Concierge">Concierge</option>
-            <option value="Rede de parceiros">Rede de parceiros</option>
-            <option value="Coral Collection">Explorar a Collection</option>
-            <option value="Conhecer Anne e Constança">Conhecer a nossa história</option>
+            <option value="Conversa Inicial" data-i18n="modal.optInitial">Initial Conversation</option>
+            <option value="Serviços Coral" data-i18n="modal.optServices">Explore Our Services</option>
+            <option value="Relocation" data-i18n="modal.optRelocation">Relocation</option>
+            <option value="Compra" data-i18n="modal.optBuy">Buying</option>
+            <option value="Venda" data-i18n="modal.optSell">Selling</option>
+            <option value="Arrendamento" data-i18n="modal.optRent">Renting</option>
+            <option value="Investimento" data-i18n="modal.optInvest">Investment</option>
+            <option value="Concierge" data-i18n="modal.optConcierge">Concierge</option>
+            <option value="Rede de parceiros" data-i18n="modal.optBusiness">Business Connections</option>
+            <option value="Coral Collection" data-i18n="modal.optCollection">Explore Coral Collection</option>
+            <option value="Conhecer Anne e Constança" data-i18n="modal.optAbout">About Us &amp; Founders</option>
           </select>
         </div>
-        <button type="submit" class="pill-btn pill-btn--dark"><span>Enviar mensagem</span><span class="pill-btn__circle" aria-hidden="true">→</span></button>
+        <button type="submit" class="pill-btn pill-btn--dark">
+          <span data-i18n="modal.submit">Send message</span>
+          <span class="pill-btn__circle" aria-hidden="true">→</span>
+        </button>
         <p class="sanctuary-form__status" id="formStatus" role="status" aria-live="polite"></p>
       </form>
     </div>

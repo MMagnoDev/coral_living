@@ -382,11 +382,64 @@
       'business.author':
         'We share a carefully vetted network of partners, professionals, and local contacts to streamline processes, unlock international business opportunities, and help you find your place.',
 
+      'founders.metaTitle': 'The Founders | Coral Living',
       'founders.eyebrow': 'THE FOUNDERS',
       'founders.heading': 'Two women.<br />One shared vision.',
       'founders.lead':
         'Meet Anne and Constança and the vision behind Coral: guiding every client with closeness, deep local knowledge, and meaningful connections.',
       'founders.cta': 'Discover our story',
+      'founders.role': 'CO-FOUNDER · CORAL LIVING',
+      'founders.anneBio':
+        "With a keen eye for how each person inhabits a space and experiences a transition, Anne brings closeness, cultural fluency, and a thoughtful understanding of every client's priorities.",
+      'founders.constancaBio':
+        'With deep knowledge of Cascais and Lisbon, Constança combines real estate judgement, process rigour, and a trusted network of local and international relationships built over years.',
+      'founders.faqEyebrow': 'FREQUENTLY ASKED QUESTIONS',
+      'founders.faqHeading': 'What we are<br />asked most.',
+      'founders.q1': 'How does working with Coral begin?',
+      'founders.a1':
+        'Everything starts with an unhurried conversation. First, we get to know who is arriving, your way of living, and your priorities. Only then do we design the right path.',
+      'founders.q2': 'Why a special focus on Cascais and Lisbon?',
+      'founders.a2':
+        'These are territories we know and study street by street—from the architecture and light of each neighbourhood to the rhythm of schools, communities, and off-market opportunities.',
+      'founders.q3': 'Do you also advise investors and property sellers?',
+      'founders.a3':
+        'Yes. We curate and analyse real estate opportunities aligned with your goals, and provide dedicated representation when selling properties.',
+
+      'aboutPage.metaTitle': 'About Us | Coral Living',
+      'aboutPage.heroTitle': 'First, we <em>get to know</em><br />who is arriving.',
+      'aboutPage.heroSubtitle':
+        'Before looking for a home or planning a move, we want to understand your way of living, your priorities, and what you wish to build.',
+      'aboutPage.philEyebrow': 'OUR PHILOSOPHY',
+      'aboutPage.p1.title': 'Listening before searching',
+      'aboutPage.p1.desc':
+        'Every transition has its own rhythm. We understand routines, architectural preferences, schools, and business goals before selecting any address or partner.',
+      'aboutPage.p2.title': 'Reading the territory',
+      'aboutPage.p2.desc':
+        'We study Cascais, Lisbon, and international markets closely—evaluating natural light, surroundings, neighbourhood dynamics, and lasting value.',
+      'aboutPage.p3.title': 'Real integration',
+      'aboutPage.p3.desc':
+        'Our work continues well beyond choosing a property, connecting clients with legal partners, local services, and everyday life in Portugal.',
+
+      'territory.eyebrow': 'TERRITORY',
+      'territory.heroTitle': 'Cascais &amp; Lisbon,<br /><em>with close attention.</em>',
+      'territory.heroSubtitle':
+        'Two complementary ways of living in Portugal. Atlantic light, historic neighbourhoods, international schools, and a rhythm that invites you to stay.',
+      'territory.c1.eyebrow': 'CASCAIS & ESTORIL',
+      'territory.c1.title': 'Atlantic light and outdoor living',
+      'territory.c1.desc':
+        'Between the historic village, bay, and seafront promenade, Cascais blends coastal calm, international schools, and year-round quality of life.',
+      'territory.c2.eyebrow': 'LISBOA',
+      'territory.c2.title': 'Neighbourhoods with soul and urban rhythm',
+      'territory.c2.desc':
+        'Lapa, Estrela, Príncipe Real, and Chiado bring classic architecture, culture, gastronomy, and hillside viewpoints overlooking the Tagus.',
+      'territory.c3.eyebrow': 'COASTLINE',
+      'territory.c3.title': 'The sea as an extension of home',
+      'territory.c3.desc':
+        'From sheltered coves to surfing beaches, the Atlantic sets the daily pace with morning light and open horizons.',
+      'territory.c4.eyebrow': 'HERITAGE',
+      'territory.c4.title': 'Architecture with history',
+      'territory.c4.desc':
+        'Traditional stonework, manor estates, and contemporary renovations coexisting in natural balance with the surrounding landscape.',
 
       'aboutClosing.eyebrow': 'ABOUT US',
       'aboutClosing.heading':
@@ -408,6 +461,7 @@
       'footer.hoursLabel': 'AVAILABILITY',
       'footer.daysValue': 'Monday to Friday',
       'footer.scheduleLabel': 'HOURS',
+      'footer.copyright': '© 2026 Coral. All rights reserved.',
 
       'modal.eyebrow': 'CORAL · INTERNATIONAL CONSULTANCY',
       'modal.title': 'The first step is <em>getting to know each other.</em>',
@@ -806,11 +860,64 @@
       'business.author':
         'Partilhamos uma rede cuidadosamente selecionada de parceiros, profissionais e contactos locais para facilitar processos, criar oportunidades de negócio internacionais e ajudá-lo a encontrar o seu lugar.',
 
+      'founders.metaTitle': 'As Fundadoras | Coral Living',
       'founders.eyebrow': 'SOBRE AS FUNDADORAS',
       'founders.heading': 'Duas mulheres.<br />Uma visão partilhada.',
       'founders.lead':
         'Conheça a Anne e a Constança e a visão que dá origem à Coral: acompanhar cada pessoa com proximidade, conhecer o território em profundidade e criar ligações com significado.',
       'founders.cta': 'Conhecer a nossa história',
+      'founders.role': 'COFUNDADORA · CORAL LIVING',
+      'founders.anneBio':
+        'Com um olhar atento à forma como cada pessoa habita um espaço e vive uma transição, a Anne traz proximidade, fluência cultural e uma compreensão cuidadosa das prioridades de cada cliente.',
+      'founders.constancaBio':
+        'Com profundo conhecimento de Cascais e Lisboa, a Constança alia critério imobiliário, rigor nos processos e uma rede sólida de relações locais e internacionais construída ao longo de anos.',
+      'founders.faqEyebrow': 'PERGUNTAS FREQUENTES',
+      'founders.faqHeading': 'O que mais nos<br />perguntam.',
+      'founders.q1': 'Como começa o acompanhamento na Coral?',
+      'founders.a1':
+        'Tudo começa numa conversa tranquila. Primeiro, conhecemos quem chega, a sua forma de viver e as suas prioridades. Só depois desenhamos o percurso certo.',
+      'founders.q2': 'Porquê especial atenção a Cascais e Lisboa?',
+      'founders.a2':
+        'São territórios que conhecemos e estudamos rua a rua, desde a arquitetura e a luz de cada bairro ao ritmo de vida das escolas, comunidades e oportunidades fora do circuito óbvio.',
+      'founders.q3': 'Acompanham também investidores e processos de venda?',
+      'founders.a3':
+        'Sim. Realizamos seleção e análise de oportunidades imobiliárias alinhadas com os seus objetivos, bem como acompanhamento dedicado na venda de imóveis.',
+
+      'aboutPage.metaTitle': 'Sobre Nós | Coral Living',
+      'aboutPage.heroTitle': 'Primeiro, <em>conhecemos</em><br />quem chega.',
+      'aboutPage.heroSubtitle':
+        'Antes de procurar uma casa ou planear uma mudança, queremos conhecer a sua forma de viver, as suas prioridades e o que deseja construir.',
+      'aboutPage.philEyebrow': 'A NOSSA FILOSOFIA',
+      'aboutPage.p1.title': 'Escutar antes de procurar',
+      'aboutPage.p1.desc':
+        'Cada mudança tem o seu ritmo. Compreendemos rotinas, preferências arquitetónicas, escolas e objetivos antes de selecionar qualquer morada ou parceiro.',
+      'aboutPage.p2.title': 'Ler o território',
+      'aboutPage.p2.desc':
+        'Estudamos Cascais, Lisboa e mercados internacionais em profundidade — avaliando luz natural, envolvente, dinâmica de bairro e valor duradouro.',
+      'aboutPage.p3.title': 'Integração real',
+      'aboutPage.p3.desc':
+        'O nosso trabalho continua muito além da escolha de um imóvel, ligando os clientes a parceiros jurídicos, serviços locais e à vida quotidiana em Portugal.',
+
+      'territory.eyebrow': 'TERRITÓRIO',
+      'territory.heroTitle': 'Cascais &amp; Lisboa,<br /><em>com atenção especial.</em>',
+      'territory.heroSubtitle':
+        'Duas formas complementares de viver Portugal. Luz atlântica, bairros históricos, escolas internacionais e um ritmo de vida que convida a ficar.',
+      'territory.c1.eyebrow': 'CASCAIS & ESTORIL',
+      'territory.c1.title': 'Luz atlântica e vida ao ar livre',
+      'territory.c1.desc':
+        'Entre a vila histórica, a baía e o paredão junto ao mar, Cascais combina tranquilidade costeira, escolas internacionais e qualidade de vida todo o ano.',
+      'territory.c2.eyebrow': 'LISBOA',
+      'territory.c2.title': 'Bairros com alma e ritmo urbano',
+      'territory.c2.desc':
+        'Lapa, Estrela, Príncipe Real e Chiado oferecem arquitetura clássica, cultura, gastronomia e miradouros sobre o Tejo.',
+      'territory.c3.eyebrow': 'LINHA DE COSTA',
+      'territory.c3.title': 'O mar como extensão da casa',
+      'territory.c3.desc':
+        'De enseadas abrigadas a praias de surf, o Atlântico marca o ritmo dos dias com luz de manhã cedo e horizonte aberto.',
+      'territory.c4.eyebrow': 'PATRIMÓNIO',
+      'territory.c4.title': 'Arquitetura com história',
+      'territory.c4.desc':
+        'Cantarias tradicionais, quintas históricas e projetos contemporâneos de reabilitação em equilíbrio natural com a paisagem.',
 
       'aboutClosing.eyebrow': 'SOBRE NÓS',
       'aboutClosing.heading':
@@ -832,6 +939,7 @@
       'footer.hoursLabel': 'ATENDIMENTO',
       'footer.daysValue': 'Segunda a Sexta',
       'footer.scheduleLabel': 'HORÁRIO',
+      'footer.copyright': '© 2026 Coral. Todos os direitos reservados.',
 
       'modal.eyebrow': 'CORAL · CONSULTORIA INTERNACIONAL',
       'modal.title': 'O primeiro passo é <em>conhecermo-nos.</em>',
