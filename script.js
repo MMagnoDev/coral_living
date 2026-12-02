@@ -207,26 +207,33 @@
 
   serviceItems.forEach((item) => {
     const trigger = item.querySelector('.service-item__trigger');
+    const toggleBtn = item.querySelector('.service-item__toggle');
     if (!trigger) return;
 
-    trigger.addEventListener('click', () => {
+    const handleToggle = () => {
       const isCurrentlyOpen = item.classList.contains('is-open');
 
       serviceItems.forEach((other) => {
         other.classList.remove('is-open');
         const otherBtn = other.querySelector('.service-item__trigger');
+        const otherToggle = other.querySelector('.service-item__toggle');
         if (otherBtn) otherBtn.setAttribute('aria-expanded', 'false');
+        if (otherToggle) otherToggle.setAttribute('aria-expanded', 'false');
       });
 
       if (!isCurrentlyOpen) {
         item.classList.add('is-open');
         trigger.setAttribute('aria-expanded', 'true');
+        if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
       }
 
       if (lenis) {
         window.setTimeout(() => lenis.resize(), 480);
       }
-    });
+    };
+
+    trigger.addEventListener('click', handleToggle);
+    if (toggleBtn) toggleBtn.addEventListener('click', handleToggle);
   });
 
   /* ------------------------------------------------------------------------
@@ -387,11 +394,16 @@
   if (sanctuaryForm) {
     sanctuaryForm.addEventListener('submit', (e) => {
       e.preventDefault();
+      const lang = window.CORAL_LANG || 'en';
       const guestName =
-        document.getElementById('guestName')?.value?.trim() || 'Visitante';
-      const ritual = guestRitualSelect?.value || 'Conversa Inicial';
+        document.getElementById('guestName')?.value?.trim() ||
+        (lang === 'pt' ? 'Visitante' : 'Guest');
+      const ritual = guestRitualSelect?.value || (lang === 'pt' ? 'Conversa Inicial' : 'Initial Conversation');
       if (formStatus) {
-        formStatus.textContent = `Obrigado, ${guestName}. Recebemos o seu pedido sobre ${ritual}. Entraremos em contacto consigo muito em breve.`;
+        formStatus.textContent =
+          lang === 'pt'
+            ? `Obrigado, ${guestName}. Recebemos o seu pedido sobre ${ritual}. Entraremos em contacto consigo muito em breve.`
+            : `Thank you, ${guestName}. We have received your inquiry regarding ${ritual}. We will get in touch with you very soon.`;
       }
       sanctuaryForm.reset();
     });

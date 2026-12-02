@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -26,29 +26,35 @@
   <div class="scroll-progress" aria-hidden="true">
     <div class="scroll-progress__bar" id="scrollProgressBar"></div>
   </div>
-
-  <header class="site-header" id="siteHeader">
+  <header class="site-header site-header--centered" id="siteHeader">
     <div class="site-header__inner container">
-      <a href="index.html" class="brand" aria-label="Coral Living Início">
-        <img src="logo.png" alt="Coral Living" class="brand__logo" />
-      </a>
-
-      <nav class="site-nav" aria-label="Navegação Principal">
-        <a href="a-coral.html" class="site-nav__link">A Coral</a>
-        <a href="servicos.html" class="site-nav__link">Serviços</a>
-        <a href="collection.html" class="site-nav__link">Collection</a>
-        <a href="comunidade.html" class="site-nav__link">Comunidade</a>
+      <nav class="site-header__left" aria-label="Primary Navigation Left">
+        <a href="a-coral.html" class="site-nav__link" data-i18n="nav.about">About Us</a>
+        <a href="servicos.html" class="site-nav__link" data-i18n="nav.services">Our Services</a>
       </nav>
 
+      <a href="index.html" class="brand" aria-label="Coral Living Home">
+        <img src="logo.webp" alt="Coral Living" class="brand__logo" />
+      </a>
+
       <div class="site-header__actions">
-        <a href="cascais-lisboa.html" class="header-meta-link is-active">Cascais &amp; Lisboa</a>
-        <a href="fundadoras.html" class="header-meta-link">Fundadoras</a>
+        <nav class="site-nav--right" aria-label="Primary Navigation Right">
+          <a href="collection.html" class="site-nav__link" data-i18n="nav.collection">Coral Collection</a>
+          <a href="comunidade.html" class="site-nav__link" data-i18n="nav.business">Business Connections</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn is-active" data-lang-btn="en">EN</button>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-switch__btn" data-lang-btn="pt">PT</button>
+        </div>
+
         <button type="button" class="header-tour-btn" data-open-modal data-ritual="Conversa Inicial">
-          <span>Vamos conversar</span>
+          <span data-i18n="cta.getInTouch">Get in touch!</span>
           <span class="arrow-ne" aria-hidden="true">↗</span>
         </button>
 
-        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-expanded="false">
           <span></span>
           <span></span>
         </button>
@@ -57,17 +63,21 @@
   </header>
 
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
-    <nav class="mobile-drawer__nav" aria-label="Navegação Mobile">
-      <a href="a-coral.html" class="mobile-drawer__link">A Coral</a>
-      <a href="servicos.html" class="mobile-drawer__link">Serviços</a>
-      <a href="collection.html" class="mobile-drawer__link">Collection</a>
-      <a href="comunidade.html" class="mobile-drawer__link">Comunidade</a>
-      <a href="cascais-lisboa.html" class="mobile-drawer__link">Cascais &amp; Lisboa</a>
-      <a href="fundadoras.html" class="mobile-drawer__link">Fundadoras</a>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="index.html" class="mobile-drawer__link" data-i18n="nav.home">Home</a>
+      <a href="a-coral.html" class="mobile-drawer__link" data-i18n="nav.about">About Us</a>
+      <a href="servicos.html" class="mobile-drawer__link" data-i18n="nav.services">Our Services</a>
+      <a href="collection.html" class="mobile-drawer__link" data-i18n="nav.collection">Coral Collection</a>
+      <a href="comunidade.html" class="mobile-drawer__link" data-i18n="nav.business">Business Connections</a>
       <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conversa Inicial">
-        <span>Vamos conversar</span>
+        <span data-i18n="cta.getInTouch">Get in touch!</span>
         <span class="pill-btn__icon">↗</span>
       </button>
+      <div class="lang-switch lang-switch--drawer" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-switch__btn is-active" data-lang-btn="en">EN</button>
+        <span class="lang-switch__sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-switch__btn" data-lang-btn="pt">PT</button>
+      </div>
     </nav>
   </div>
 
@@ -75,7 +85,7 @@
     <section class="subpage-hero">
       <div class="hero__media" data-parallax="-0.16">
         <img
-          src="public/images/03_Praca_1920x1080.jpg"
+          src="public/images/03_Praca_1920x1080.webp"
           alt="Praça histórica com calçada portuguesa e azulejos em Cascais"
           class="hero__img"
         />
@@ -110,7 +120,7 @@
     <section class="section-pad">
       <div class="organic-flora organic-flora--subpage-top-left" data-parallax-box="0.06" aria-hidden="true">
         <img
-          src="public/images/img_fundo/Flor%20verde-lim%C3%A3o%20com%20ramos%20longos-1%20(1).png"
+          src="public/images/img_fundo/Flor%20verde-lim%C3%A3o%20com%20ramos%20longos-1%20(1).webp"
           alt=""
           loading="lazy"
         />
@@ -121,7 +131,7 @@
             <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>CASCAIS &amp; ESTORIL</span>
             <h2 class="collection-card__title">Luz atlântica e vida ao ar livre</h2>
             <div class="image-frame image-frame--4x3">
-              <img src="public/images/04_Boca_do_Inferno.jpg" alt="Costa atlântica na Boca do Inferno em Cascais" loading="lazy" />
+              <img src="public/images/04_Boca_do_Inferno.webp" alt="Costa atlântica na Boca do Inferno em Cascais" loading="lazy" />
             </div>
             <p class="body-muted">
               Da vila histórica ao Monte Estoril, da Guia ao Guincho, Cascais
@@ -135,7 +145,7 @@
             <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>LISBOA HISTÓRICA &amp; CONTEMPORÂNEA</span>
             <h2 class="collection-card__title">Bairros com alma e ritmo urbano</h2>
             <div class="image-frame image-frame--4x3">
-              <img src="public/images/02_Rua_Comercial_1920x1080.jpg" alt="Rua pedonal histórica portuguesa" loading="lazy" />
+              <img src="public/images/02_Rua_Comercial_1920x1080.webp" alt="Rua pedonal histórica portuguesa" loading="lazy" />
             </div>
             <p class="body-muted">
               Lapa, Príncipe Real, Chiado, Estrela e Avenidas Novas revelam
@@ -148,7 +158,7 @@
             <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>LINHA DE COSTA</span>
             <h2 class="collection-card__title">O mar como extensão da casa</h2>
             <div class="image-frame image-frame--4x3">
-              <img src="public/images/06_Praia.jpg" alt="Praia de águas claras na costa de Cascais" loading="lazy" />
+              <img src="public/images/06_Praia.webp" alt="Praia de águas claras na costa de Cascais" loading="lazy" />
             </div>
             <p class="body-muted">
               Paredão matinal, mercados locais e pequenas enseadas onde o tempo
@@ -160,7 +170,7 @@
             <span class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>PATRIMÓNIO &amp; JARDINS</span>
             <h2 class="collection-card__title">Arquitetura com história</h2>
             <div class="image-frame image-frame--4x3">
-              <img src="public/images/03_Rua.jpg" alt="Avenida arborizada junto à costa de Cascais" loading="lazy" />
+              <img src="public/images/03_Rua.webp" alt="Avenida arborizada junto à costa de Cascais" loading="lazy" />
             </div>
             <p class="body-muted">
               Ajudamos a distinguir os lugares que mantêm autenticidade e
@@ -175,7 +185,7 @@
   <footer class="site-footer" id="footer">
     <div class="organic-flora organic-flora--footer-seam" data-parallax-box="-0.06" aria-hidden="true">
       <img
-        src="public/images/img_fundo/Flor%20esbo%C3%A7ada%20amarelo-lima%20com%20ramo%20sinuoso-2%20(1).png"
+        src="public/images/img_fundo/Flor%20esbo%C3%A7ada%20amarelo-lima%20com%20ramo%20sinuoso-2%20(1).webp"
         alt=""
         loading="lazy"
       />
@@ -184,7 +194,6 @@
       <div class="footer__top">
         <div class="footer__cta-col" data-reveal="fade-up">
           <span class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>CONTACTO</span>
-          <h2 class="footer__heading">O que gostaria de<br />construir em <em>Portugal?</em></h2>
           <p class="footer__lead">Conte-nos o que procura, o que imagina e o que precisa de esclarecer. O primeiro passo é conhecermo-nos.</p>
           <div class="footer__cta-actions">
             <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conversa Inicial">
@@ -201,15 +210,14 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <a href="index.html" class="brand brand--footer" aria-label="Coral Living Início"><img src="logo.png" alt="Coral Living" class="brand__logo brand__logo--footer" /></a>
+        <a href="index.html" class="brand brand--footer" aria-label="Coral Living Início"><img src="logo.webp" alt="Coral Living" class="brand__logo brand__logo--footer" /></a>
         <p class="footer__copyright">© 2026 Coral. Todos os direitos reservados.</p>
-        <nav class="footer__nav" aria-label="Navegação Rodapé">
-          <a href="a-coral.html">A Coral</a>
-          <a href="servicos.html">Serviços</a>
-          <a href="collection.html">Collection</a>
-          <a href="comunidade.html">Comunidade</a>
-          <a href="cascais-lisboa.html">Cascais &amp; Lisboa</a>
-          <a href="fundadoras.html">Fundadoras</a>
+        <nav class="footer__nav" aria-label="Footer Navigation">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="a-coral.html" data-i18n="nav.about">About Us</a>
+          <a href="servicos.html" data-i18n="nav.services">Our Services</a>
+          <a href="collection.html" data-i18n="nav.collection">Coral Collection</a>
+          <a href="comunidade.html" data-i18n="nav.business">Business Connections</a>
         </nav>
       </div>
     </div>
@@ -242,6 +250,7 @@
   </div>
 
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

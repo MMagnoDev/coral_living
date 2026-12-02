@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Coral | O seu lugar em Portugal</title>
+  <title data-i18n="meta.homeTitle">Coral Living | International Consultancy</title>
   <meta
     name="description"
-    content="Acompanhamos pessoas, famílias e investidores que desejam viver, investir ou começar uma nova etapa em Portugal. Especial atenção a Cascais e Lisboa."
+    content="We connect individuals and businesses with the right opportunities, trusted partners, and tailored solutions — in Portugal and beyond."
+    data-i18n-content="meta.homeDesc"
   />
 
   <!-- Distinctive Editorial Typography: Instrument Serif + Newsreader + Switzer / Hanken Grotesk -->
@@ -35,28 +36,35 @@
   </div>
 
   <!-- Top Navigation -->
-  <header class="site-header" id="siteHeader">
+  <header class="site-header site-header--centered" id="siteHeader">
     <div class="site-header__inner container">
-      <a href="index.html" class="brand" aria-label="Coral Living Início">
+      <nav class="site-header__left" aria-label="Primary Navigation Left">
+        <a href="a-coral.html" class="site-nav__link" data-i18n="nav.about">About Us</a>
+        <a href="servicos.html" class="site-nav__link" data-i18n="nav.services">Our Services</a>
+      </nav>
+
+      <a href="index.html" class="brand" aria-label="Coral Living Home">
         <img
-          src="logo.png"
+          src="logo.webp"
           alt="Coral Living"
           class="brand__logo"
         />
       </a>
 
-      <nav class="site-nav" aria-label="Navegação Principal">
-        <a href="a-coral.html" class="site-nav__link">A Coral</a>
-        <a href="servicos.html" class="site-nav__link">Serviços</a>
-        <a href="collection.html" class="site-nav__link">Collection</a>
-        <a href="comunidade.html" class="site-nav__link">Comunidade</a>
-      </nav>
-
       <div class="site-header__actions">
-        <a href="cascais-lisboa.html" class="header-meta-link">Cascais &amp; Lisboa</a>
-        <a href="fundadoras.html" class="header-meta-link">Fundadoras</a>
+        <nav class="site-nav--right" aria-label="Primary Navigation Right">
+          <a href="collection.html" class="site-nav__link" data-i18n="nav.collection">Coral Collection</a>
+          <a href="comunidade.html" class="site-nav__link" data-i18n="nav.business">Business Connections</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn is-active" data-lang-btn="en">EN</button>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-switch__btn" data-lang-btn="pt">PT</button>
+        </div>
+
         <button type="button" class="header-tour-btn" data-open-modal data-ritual="Conversa Inicial">
-          <span>Vamos conversar</span>
+          <span data-i18n="cta.getInTouch">Get in touch!</span>
           <span class="arrow-ne" aria-hidden="true">↗</span>
         </button>
 
@@ -64,7 +72,7 @@
           type="button"
           class="mobile-menu-toggle"
           id="mobileMenuToggle"
-          aria-label="Abrir menu"
+          aria-label="Open menu"
           aria-expanded="false"
         >
           <span></span>
@@ -76,17 +84,21 @@
 
   <!-- Mobile Navigation Drawer -->
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
-    <nav class="mobile-drawer__nav" aria-label="Navegação Mobile">
-      <a href="a-coral.html" class="mobile-drawer__link">A Coral</a>
-      <a href="servicos.html" class="mobile-drawer__link">Serviços</a>
-      <a href="collection.html" class="mobile-drawer__link">Collection</a>
-      <a href="comunidade.html" class="mobile-drawer__link">Comunidade</a>
-      <a href="cascais-lisboa.html" class="mobile-drawer__link">Cascais &amp; Lisboa</a>
-      <a href="fundadoras.html" class="mobile-drawer__link">Fundadoras</a>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="index.html" class="mobile-drawer__link" data-i18n="nav.home">Home</a>
+      <a href="a-coral.html" class="mobile-drawer__link" data-i18n="nav.about">About Us</a>
+      <a href="servicos.html" class="mobile-drawer__link" data-i18n="nav.services">Our Services</a>
+      <a href="collection.html" class="mobile-drawer__link" data-i18n="nav.collection">Coral Collection</a>
+      <a href="comunidade.html" class="mobile-drawer__link" data-i18n="nav.business">Business Connections</a>
       <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conversa Inicial">
-        <span>Vamos conversar</span>
+        <span data-i18n="cta.getInTouch">Get in touch!</span>
         <span class="pill-btn__icon">↗</span>
       </button>
+      <div class="lang-switch lang-switch--drawer" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-switch__btn is-active" data-lang-btn="en">EN</button>
+        <span class="lang-switch__sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-switch__btn" data-lang-btn="pt">PT</button>
+      </div>
     </nav>
   </div>
 
@@ -95,7 +107,7 @@
     <section class="hero" id="hero">
       <div class="hero__media" data-parallax="-0.18">
         <img
-          src="public/images/Pal%C3%A1cio%20de%20Cascais%20%C3%A0%20beira-mar-1.png"
+          src="public/images/Pal%C3%A1cio%20de%20Cascais%20%C3%A0%20beira-mar-1.webp"
           alt="Palácio histórico de Cascais à beira-mar em Portugal"
           class="hero__img"
         />
@@ -104,23 +116,22 @@
 
       <div class="hero__content container">
         <div class="hero__whisper-row" data-reveal="fade">
-          <span class="micro-label micro-label--light">Cascais &amp; Lisboa · Portugal</span>
+          <span class="micro-label micro-label--light" data-i18n="hero.eyebrow">International Consultancy</span>
         </div>
 
         <div class="hero__bottom">
-          <h1 class="hero__title">
-            <span class="line-mask"><span class="line-mask__inner" data-hero-line>O seu lugar em Portugal.</span></span>
-            <span class="line-mask"><span class="line-mask__inner" data-hero-line>Uma nova etapa, <em>acompanhada de perto.</em></span></span>
+          <h1 class="hero__title" data-i18n-html="hero.title">
+            <span class="line-mask"><span class="line-mask__inner is-visible" data-hero-line>Connecting People,</span></span>
+            <span class="line-mask"><span class="line-mask__inner is-visible" data-hero-line>Places &amp; <em>Opportunities.</em></span></span>
           </h1>
 
           <div class="hero__aside" data-hero-aside>
-            <p class="hero__subtitle">
-              Acompanhamos pessoas, famílias e investidores que desejam viver,
-              investir ou começar uma nova etapa em Portugal. Um percurso pensado
-              à sua medida, com especial atenção a Cascais e Lisboa.
+            <p class="hero__subtitle" data-i18n="hero.subtitle">
+              We connect individuals and businesses with the right opportunities,
+              trusted partners, and tailored solutions — in Portugal and beyond.
             </p>
             <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conversa Inicial">
-              <span>Vamos conversar</span>
+              <span data-i18n="cta.getInTouch">Get in touch!</span>
               <span class="pill-btn__circle" aria-hidden="true">→</span>
             </button>
           </div>
@@ -132,7 +143,7 @@
     <section class="about section-pad" id="about">
       <div class="organic-flora organic-flora--hero-seam" data-parallax-box="0.06" aria-hidden="true">
         <img
-          src="public/images/img_fundo/Flor%20elegante%20em%20linhas%20verde-lim%C3%A3o-4.png"
+          src="public/images/img_fundo/Flor%20elegante%20em%20linhas%20verde-lim%C3%A3o-4.webp"
           alt=""
           loading="lazy"
         />
@@ -142,15 +153,14 @@
           <div class="about__eyebrow-col" data-reveal="fade-up">
             <span class="eyebrow">
               <span class="eyebrow__dot" aria-hidden="true"></span>
-              APRESENTAÇÃO DA CORAL
+              <span data-i18n="about.eyebrow">ABOUT US</span>
             </span>
           </div>
 
           <div class="about__statement-col">
-            <h2 class="editorial-statement" data-reveal="lines">
-              Primeiro, <em>conhecemos</em> quem chega. Antes de procurar uma casa
-              ou planear uma mudança, queremos conhecer a sua forma de viver, as
-              suas prioridades e o que deseja construir.
+            <h2 class="editorial-statement" data-reveal="lines" data-i18n-html="about.statement">
+              More Than Connections. <em>Real Solutions.</em><br />
+              Every opportunity starts with understanding what matters.
             </h2>
           </div>
         </div>
@@ -163,7 +173,7 @@
             </div>
             <div class="image-frame image-frame--3x4" data-parallax-box="0.06">
               <img
-                src="public/images/01_Museu.jpg"
+                src="public/images/01_Museu.webp"
                 alt="Palacete histórico com jardim e azulejos portugueses em Cascais"
                 loading="lazy"
               />
@@ -180,7 +190,7 @@
           <figure class="showcase-card showcase-card--staggered" data-reveal="image" data-delay="120">
             <div class="image-frame image-frame--4x3" data-parallax-box="-0.05">
               <img
-                src="public/images/03_Rua.jpg"
+                src="public/images/03_Rua.webp"
                 alt="Avenida costeira com palmeiras e calçada portuguesa em Cascais"
                 loading="lazy"
               />
@@ -188,7 +198,7 @@
             <figcaption class="showcase-card__caption">
               <span class="caption-label">
                 <span class="eyebrow__dot" aria-hidden="true"></span>
-                PERCURSO À MEDIDA
+                <span data-i18n="about.caption2">TAILORED JOURNEY</span>
               </span>
             </figcaption>
           </figure>
@@ -196,9 +206,12 @@
           <!-- Column 3: Poetic Note & Stats -->
           <div class="about__metrics-col" data-reveal="fade-up" data-delay="180">
             <div class="about__note-block">
-              <p class="body-muted">
-                É a partir dessa conversa que desenhamos o seu percurso, ligando
-                pessoas, lugares e oportunidades que fazem sentido para si.
+              <p class="body-muted" data-i18n-html="about.note">
+                At Coral Living, we combine strategic insight, trusted partnerships,
+                and personalized guidance to connect people and businesses with the
+                right solutions.<br />
+                From finding a home to sourcing international business opportunities,
+                we make the right connections happen.
               </p>
               <div class="three-dots" aria-hidden="true">
                 <span></span><span></span><span></span>
@@ -210,14 +223,14 @@
                 <div class="stat-block__value">
                   <span class="count-up" data-target="100">100</span><span class="stat-block__percent">%</span>
                 </div>
-                <p class="stat-block__label">Percurso à sua medida</p>
+                <p class="stat-block__label" data-i18n="about.stat1">Tailored approach</p>
               </div>
 
               <div class="stat-block">
                 <div class="stat-block__value">
                   <span class="count-up" data-target="97">97</span><span class="stat-block__percent">%</span>
                 </div>
-                <p class="stat-block__label">Acompanhamento de perto</p>
+                <p class="stat-block__label" data-i18n="about.stat2">Close guidance</p>
               </div>
 
               <a
@@ -237,7 +250,7 @@
     <section class="services section-pad" id="services">
       <div class="organic-flora organic-flora--services-seam" data-parallax-box="-0.07" aria-hidden="true">
         <img
-          src="public/images/img_fundo/Flor%20verde-lim%C3%A3o%20com%20ramos%20longos-1%20(1).png"
+          src="public/images/img_fundo/Flor%20verde-lim%C3%A3o%20com%20ramos%20longos-1%20(1).webp"
           alt=""
           loading="lazy"
         />
@@ -247,123 +260,65 @@
           <div class="services__title-wrap" data-reveal="fade-up">
             <span class="eyebrow">
               <span class="eyebrow__dot" aria-hidden="true"></span>
-              SERVIÇOS
+              <span data-i18n="services.eyebrow">OUR SERVICES</span>
             </span>
-            <h2 class="section-heading">O apoio certo, em cada momento.</h2>
+            <h2 class="section-heading" data-i18n="services.heading">Everything from the first conversation to actually feeling at home.</h2>
           </div>
 
           <div class="services__intro-wrap" data-reveal="fade-up" data-delay="100">
             <div class="three-dots" aria-hidden="true">
               <span></span><span></span><span></span>
             </div>
-            <p class="body-muted">
-              Da preparação da mudança à escolha de uma casa, dos primeiros passos
-              em Portugal às ligações que ajudam a sentir-se parte da comunidade.
+            <p class="body-muted" data-i18n="services.intro">
+              From preparing your move to choosing a home, from your first steps
+              in Portugal to the connections that help you feel part of the community.
             </p>
             <div class="services__cta-wrap">
-              <a href="servicos.html" class="text-action-link">
-                Conhecer os serviços <span>→</span>
+              <a href="servicos.html" class="text-action-link" data-i18n-html="services.cta">
+                Explore our services <span>→</span>
               </a>
             </div>
           </div>
         </div>
 
         <div class="service-list" id="serviceList">
-          <!-- Serviço 1: Relocation -->
+          <!-- 01: Real Estate Advisory -->
           <article class="service-item" data-service-item>
             <div class="hairline" data-reveal="line"></div>
-            <button
-              type="button"
-              class="service-item__trigger"
-              aria-expanded="false"
-            >
-              <span class="service-item__eyebrow">
-                <span class="eyebrow__dot" aria-hidden="true"></span>
-                CHEGADA &amp; PROCESSOS
-              </span>
-              <span class="service-item__title">Relocation</span>
-              <span class="service-item__meta">
-                <span><em>Foco</em> Mudança</span>
-                <span><em>Âmbito</em> Documentação</span>
-                <span><em>Destino</em> Portugal</span>
-              </span>
-              <span class="service-item__toggle" aria-hidden="true">∨</span>
-            </button>
+            <div class="service-item__head">
+              <button type="button" class="service-item__trigger" aria-expanded="false">
+                <span class="service-item__eyebrow">
+                  <span class="eyebrow__dot" aria-hidden="true"></span>
+                  01
+                </span>
+                <span class="service-item__title" data-i18n="svc1.title">Real Estate Advisory</span>
+                <span class="service-item__desc" data-i18n="svc1.desc">
+                  Property opportunities, acquisitions, and tailored real estate guidance.
+                </span>
+              </button>
+              <div class="service-item__actions">
+                <button type="button" class="pill-btn pill-btn--dark service-item__cta" data-open-modal data-ritual="Compra">
+                  <span data-i18n="cta.getInTouch">Get in touch!</span>
+                  <span class="pill-btn__circle" aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="service-item__toggle" aria-label="Toggle details" aria-expanded="false">∨</button>
+              </div>
+            </div>
             <div class="service-item__panel">
               <div class="service-item__panel-inner">
                 <div class="service-triptych">
                   <div class="image-frame image-frame--wide">
-                    <img
-                      src="public/images/02_Rua_Comercial_1920x1080.jpg"
-                      alt="Rua pedonal histórica com calçada portuguesa em Cascais"
-                      loading="lazy"
-                    />
+                    <img src="public/images/02_Rua_Comercial_1920x1080.webp" alt="Historic street in Cascais" loading="lazy" />
                   </div>
                   <div class="image-frame image-frame--square">
-                    <img
-                      src="public/images/05_Praca.jpg"
-                      alt="Praça central luminosa e acolhedora"
-                      loading="lazy"
-                    />
+                    <img src="public/images/05_Praca.webp" alt="Bright central square in Cascais" loading="lazy" />
                   </div>
                   <div class="service-detail-card">
-                    <p class="service-detail-card__text">
-                      Acompanhamento na mudança para Portugal e articulação com
-                      parceiros para documentação e processos burocráticos.
-                    </p>
-                    <button type="button" class="text-action-link" data-open-modal data-ritual="Relocation">
-                      Conhecer os serviços <span>→</span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Serviço 2: Compra (Aberto por defeito mantendo a estrutura visual) -->
-          <article class="service-item is-open" data-service-item>
-            <div class="hairline" data-reveal="line"></div>
-            <button
-              type="button"
-              class="service-item__trigger"
-              aria-expanded="true"
-            >
-              <span class="service-item__eyebrow">
-                <span class="eyebrow__dot" aria-hidden="true"></span>
-                AQUISIÇÃO
-              </span>
-              <span class="service-item__title">Compra</span>
-              <span class="service-item__meta">
-                <span><em>Foco</em> Estilo de vida</span>
-                <span><em>Modo</em> À medida</span>
-                <span><em>Zona</em> Cascais &amp; Lisboa</span>
-              </span>
-              <span class="service-item__toggle" aria-hidden="true">∨</span>
-            </button>
-            <div class="service-item__panel">
-              <div class="service-item__panel-inner">
-                <div class="service-triptych service-triptych--photos">
-                  <div class="image-frame image-frame--bath">
-                    <img
-                      src="public/images/02_Vista_Aerea.jpg"
-                      alt="Vista aérea da baía e casario branco de Cascais"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="image-frame image-frame--candle">
-                    <img
-                      src="public/images/03_Praca_1920x1080.jpg"
-                      alt="Praça com azulejos tradicionais e calçada portuguesa em Cascais"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="service-detail-card">
-                    <p class="service-detail-card__text">
-                      Uma procura orientada pelo seu estilo de vida, pelas suas
-                      necessidades e pelo que espera de uma casa.
+                    <p class="service-detail-card__text" data-i18n="svc1.detail">
+                      Strategic advisory across buying, selling, renting, and real estate investment with curated off-market and on-market opportunities.
                     </p>
                     <button type="button" class="text-action-link" data-open-modal data-ritual="Compra">
-                      Conhecer os serviços <span>→</span>
+                      <span data-i18n="cta.getInTouch">Get in touch!</span> <span>→</span>
                     </button>
                   </div>
                 </div>
@@ -371,254 +326,175 @@
             </div>
           </article>
 
-          <!-- Serviço 3: Venda -->
+          <!-- 02: Business Connections -->
           <article class="service-item" data-service-item>
             <div class="hairline" data-reveal="line"></div>
-            <button
-              type="button"
-              class="service-item__trigger"
-              aria-expanded="false"
-            >
-              <span class="service-item__eyebrow">
-                <span class="eyebrow__dot" aria-hidden="true"></span>
-                REPRESENTAÇÃO
-              </span>
-              <span class="service-item__title">Venda</span>
-              <span class="service-item__meta">
-                <span><em>Foco</em> Valorização</span>
-                <span><em>Modo</em> Dedicado</span>
-                <span><em>Zona</em> Cascais &amp; Lisboa</span>
-              </span>
-              <span class="service-item__toggle" aria-hidden="true">∨</span>
-            </button>
-            <div class="service-item__panel">
-              <div class="service-item__panel-inner">
-                <div class="service-triptych">
-                  <div class="image-frame image-frame--wide">
-                    <img
-                      src="public/images/01_Museu.jpg"
-                      alt="Imóvel e património arquitetónico representado pela Coral"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="image-frame image-frame--square">
-                    <img
-                      src="public/images/Pal%C3%A1cio%20de%20Cascais%20%C3%A0%20beira-mar-1.png"
-                      alt="Arquitetura costeira singular em Cascais"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="service-detail-card">
-                    <p class="service-detail-card__text">
-                      Acompanhamento na venda do seu imóvel, com atenção às suas
-                      características e aos seus objetivos.
-                    </p>
-                    <button type="button" class="text-action-link" data-open-modal data-ritual="Venda">
-                      Conhecer os serviços <span>→</span>
-                    </button>
-                  </div>
-                </div>
+            <div class="service-item__head">
+              <button type="button" class="service-item__trigger" aria-expanded="false">
+                <span class="service-item__eyebrow">
+                  <span class="eyebrow__dot" aria-hidden="true"></span>
+                  02
+                </span>
+                <span class="service-item__title" data-i18n="svc2.title">Business Connections</span>
+                <span class="service-item__desc" data-i18n="svc2.desc">
+                  Connecting buyers, sellers, suppliers, and businesses across international markets.
+                </span>
+              </button>
+              <div class="service-item__actions">
+                <button type="button" class="pill-btn pill-btn--dark service-item__cta" data-open-modal data-ritual="Rede de parceiros">
+                  <span data-i18n="cta.getInTouch">Get in touch!</span>
+                  <span class="pill-btn__circle" aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="service-item__toggle" aria-label="Toggle details" aria-expanded="false">∨</button>
               </div>
             </div>
-          </article>
-
-          <!-- Serviço 4: Arrendamento -->
-          <article class="service-item" data-service-item>
-            <div class="hairline" data-reveal="line"></div>
-            <button
-              type="button"
-              class="service-item__trigger"
-              aria-expanded="false"
-            >
-              <span class="service-item__eyebrow">
-                <span class="eyebrow__dot" aria-hidden="true"></span>
-                NOVA ETAPA
-              </span>
-              <span class="service-item__title">Arrendamento</span>
-              <span class="service-item__meta">
-                <span><em>Foco</em> Localização</span>
-                <span><em>Modo</em> Flexível</span>
-                <span><em>Zona</em> Portugal</span>
-              </span>
-              <span class="service-item__toggle" aria-hidden="true">∨</span>
-            </button>
             <div class="service-item__panel">
               <div class="service-item__panel-inner">
                 <div class="service-triptych">
                   <div class="image-frame image-frame--wide">
-                    <img
-                      src="public/images/03_Rua.jpg"
-                      alt="Bairro residencial e passeio junto ao mar em Cascais"
-                      loading="lazy"
-                    />
+                    <img src="public/images/03_Praca_1920x1080.webp" alt="Meeting point in Cascais" loading="lazy" />
                   </div>
                   <div class="image-frame image-frame--square">
-                    <img
-                      src="public/images/06_Praia.jpg"
-                      alt="Enseada serena e águas claras na costa de Cascais"
-                      loading="lazy"
-                    />
+                    <img src="public/images/04_Boca_do_Inferno.webp" alt="Atlantic coast in Cascais" loading="lazy" />
                   </div>
                   <div class="service-detail-card">
-                    <p class="service-detail-card__text">
-                      Apoio na escolha de uma casa e de uma localização adequadas
-                      à etapa que está a viver.
-                    </p>
-                    <button type="button" class="text-action-link" data-open-modal data-ritual="Arrendamento">
-                      Conhecer os serviços <span>→</span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Serviço 5: Investimento -->
-          <article class="service-item" data-service-item>
-            <div class="hairline" data-reveal="line"></div>
-            <button
-              type="button"
-              class="service-item__trigger"
-              aria-expanded="false"
-            >
-              <span class="service-item__eyebrow">
-                <span class="eyebrow__dot" aria-hidden="true"></span>
-                PATRIMÓNIO
-              </span>
-              <span class="service-item__title">Investimento</span>
-              <span class="service-item__meta">
-                <span><em>Foco</em> Análise</span>
-                <span><em>Modo</em> Estratégico</span>
-                <span><em>Zona</em> Cascais &amp; Lisboa</span>
-              </span>
-              <span class="service-item__toggle" aria-hidden="true">∨</span>
-            </button>
-            <div class="service-item__panel">
-              <div class="service-item__panel-inner">
-                <div class="service-triptych">
-                  <div class="image-frame image-frame--wide">
-                    <img
-                      src="public/images/02_Vista_Aerea.jpg"
-                      alt="Perspetiva aérea sobre zonas prime de Cascais"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="image-frame image-frame--square">
-                    <img
-                      src="public/images/Cascais_%20farol%20e%20%C3%A1guas%20turquesa-2.png"
-                      alt="Farol e património costeiro de elevado valor em Cascais"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="service-detail-card">
-                    <p class="service-detail-card__text">
-                      Seleção e análise de oportunidades imobiliárias alinhadas
-                      com os seus objetivos.
-                    </p>
-                    <button type="button" class="text-action-link" data-open-modal data-ritual="Investimento">
-                      Conhecer os serviços <span>→</span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Serviço 6: Concierge -->
-          <article class="service-item" data-service-item>
-            <div class="hairline" data-reveal="line"></div>
-            <button
-              type="button"
-              class="service-item__trigger"
-              aria-expanded="false"
-            >
-              <span class="service-item__eyebrow">
-                <span class="eyebrow__dot" aria-hidden="true"></span>
-                QUOTIDIANO
-              </span>
-              <span class="service-item__title">Concierge</span>
-              <span class="service-item__meta">
-                <span><em>Foco</em> Chegada</span>
-                <span><em>Modo</em> Personalizado</span>
-                <span><em>Zona</em> Portugal</span>
-              </span>
-              <span class="service-item__toggle" aria-hidden="true">∨</span>
-            </button>
-            <div class="service-item__panel">
-              <div class="service-item__panel-inner">
-                <div class="service-triptych">
-                  <div class="image-frame image-frame--wide">
-                    <img
-                      src="public/images/05_Praca.jpg"
-                      alt="Vida quotidiana em praça ensolarada no centro de Cascais"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="image-frame image-frame--square">
-                    <img
-                      src="public/images/02_Rua_Comercial_1920x1080.jpg"
-                      alt="Comércio local e rotina diária em Portugal"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="service-detail-card">
-                    <p class="service-detail-card__text">
-                      Apoio personalizado para facilitar a chegada e o quotidiano
-                      em Portugal.
-                    </p>
-                    <button type="button" class="text-action-link" data-open-modal data-ritual="Concierge">
-                      Conhecer os serviços <span>→</span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </article>
-
-          <!-- Serviço 7: Rede de parceiros -->
-          <article class="service-item" data-service-item>
-            <div class="hairline" data-reveal="line"></div>
-            <button
-              type="button"
-              class="service-item__trigger"
-              aria-expanded="false"
-            >
-              <span class="service-item__eyebrow">
-                <span class="eyebrow__dot" aria-hidden="true"></span>
-                COMUNIDADE
-              </span>
-              <span class="service-item__title">Rede de parceiros</span>
-              <span class="service-item__meta">
-                <span><em>Foco</em> Especialistas</span>
-                <span><em>Modo</em> Proximidade</span>
-                <span><em>Zona</em> Rede Local</span>
-              </span>
-              <span class="service-item__toggle" aria-hidden="true">∨</span>
-            </button>
-            <div class="service-item__panel">
-              <div class="service-item__panel-inner">
-                <div class="service-triptych">
-                  <div class="image-frame image-frame--wide">
-                    <img
-                      src="public/images/03_Praca_1920x1080.jpg"
-                      alt="Ponto de encontro na vila histórica de Cascais"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="image-frame image-frame--square">
-                    <img
-                      src="public/images/04_Boca_do_Inferno.jpg"
-                      alt="Paisagem atlântica emblemática na Boca do Inferno"
-                      loading="lazy"
-                    />
-                  </div>
-                  <div class="service-detail-card">
-                    <p class="service-detail-card__text">
-                      Ligações a profissionais, especialistas e à comunidade local,
-                      de acordo com o que precisa.
+                    <p class="service-detail-card__text" data-i18n="svc2.detail">
+                      Connecting international investors, founders, suppliers, and trusted local partners to unlock new cross-border opportunities.
                     </p>
                     <button type="button" class="text-action-link" data-open-modal data-ritual="Rede de parceiros">
-                      Conhecer os serviços <span>→</span>
+                      <span data-i18n="cta.getInTouch">Get in touch!</span> <span>→</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 03: Relocation & Integration -->
+          <article class="service-item" data-service-item>
+            <div class="hairline" data-reveal="line"></div>
+            <div class="service-item__head">
+              <button type="button" class="service-item__trigger" aria-expanded="false">
+                <span class="service-item__eyebrow">
+                  <span class="eyebrow__dot" aria-hidden="true"></span>
+                  03
+                </span>
+                <span class="service-item__title" data-i18n="svc3.title">Relocation &amp; Integration</span>
+                <span class="service-item__desc" data-i18n="svc3.desc">
+                  Making international transitions simpler through trusted partners and personal guidance.
+                </span>
+              </button>
+              <div class="service-item__actions">
+                <button type="button" class="pill-btn pill-btn--dark service-item__cta" data-open-modal data-ritual="Relocation">
+                  <span data-i18n="cta.getInTouch">Get in touch!</span>
+                  <span class="pill-btn__circle" aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="service-item__toggle" aria-label="Toggle details" aria-expanded="false">∨</button>
+              </div>
+            </div>
+            <div class="service-item__panel">
+              <div class="service-item__panel-inner">
+                <div class="service-triptych">
+                  <div class="image-frame image-frame--wide">
+                    <img src="public/images/01_Museu.webp" alt="Historic estate in Cascais" loading="lazy" />
+                  </div>
+                  <div class="image-frame image-frame--square">
+                    <img src="public/images/03_Rua.webp" alt="Palm-lined avenue in Cascais" loading="lazy" />
+                  </div>
+                  <div class="service-detail-card">
+                    <p class="service-detail-card__text" data-i18n="svc3.detail">
+                      End-to-end support with arrival logistics, legal and tax partner coordination, schools, and settling smoothly into life in Portugal.
+                    </p>
+                    <button type="button" class="text-action-link" data-open-modal data-ritual="Relocation">
+                      <span data-i18n="cta.getInTouch">Get in touch!</span> <span>→</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04: Project & Lifestyle -->
+          <article class="service-item" data-service-item>
+            <div class="hairline" data-reveal="line"></div>
+            <div class="service-item__head">
+              <button type="button" class="service-item__trigger" aria-expanded="false">
+                <span class="service-item__eyebrow">
+                  <span class="eyebrow__dot" aria-hidden="true"></span>
+                  04
+                </span>
+                <span class="service-item__title" data-i18n="svc4.title">Project &amp; Lifestyle</span>
+                <span class="service-item__desc" data-i18n="svc4.desc">
+                  Coordinating trusted professionals, projects, and personalized experiences.
+                </span>
+              </button>
+              <div class="service-item__actions">
+                <button type="button" class="pill-btn pill-btn--dark service-item__cta" data-open-modal data-ritual="Concierge">
+                  <span data-i18n="cta.getInTouch">Get in touch!</span>
+                  <span class="pill-btn__circle" aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="service-item__toggle" aria-label="Toggle details" aria-expanded="false">∨</button>
+              </div>
+            </div>
+            <div class="service-item__panel">
+              <div class="service-item__panel-inner">
+                <div class="service-triptych">
+                  <div class="image-frame image-frame--wide">
+                    <img src="public/images/05_Praca.webp" alt="Lifestyle in Cascais" loading="lazy" />
+                  </div>
+                  <div class="image-frame image-frame--square">
+                    <img src="public/images/02_Rua_Comercial_1920x1080.webp" alt="Local architecture and lifestyle" loading="lazy" />
+                  </div>
+                  <div class="service-detail-card">
+                    <p class="service-detail-card__text" data-i18n="svc4.detail">
+                      Tailored coordination of architects, interior designers, project managers, and concierge services built around your lifestyle.
+                    </p>
+                    <button type="button" class="text-action-link" data-open-modal data-ritual="Concierge">
+                      <span data-i18n="cta.getInTouch">Get in touch!</span> <span>→</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05: Community & Experiences -->
+          <article class="service-item" data-service-item>
+            <div class="hairline" data-reveal="line"></div>
+            <div class="service-item__head">
+              <button type="button" class="service-item__trigger" aria-expanded="false">
+                <span class="service-item__eyebrow">
+                  <span class="eyebrow__dot" aria-hidden="true"></span>
+                  05
+                </span>
+                <span class="service-item__title" data-i18n="svc5.title">Community &amp; Experiences</span>
+                <span class="service-item__desc" data-i18n="svc5.desc">
+                  Creating meaningful connections, experiences, and a sense of belonging.
+                </span>
+              </button>
+              <div class="service-item__actions">
+                <button type="button" class="pill-btn pill-btn--dark service-item__cta" data-open-modal data-ritual="Conversa Inicial">
+                  <span data-i18n="cta.getInTouch">Get in touch!</span>
+                  <span class="pill-btn__circle" aria-hidden="true">→</span>
+                </button>
+                <button type="button" class="service-item__toggle" aria-label="Toggle details" aria-expanded="false">∨</button>
+              </div>
+            </div>
+            <div class="service-item__panel">
+              <div class="service-item__panel-inner">
+                <div class="service-triptych">
+                  <div class="image-frame image-frame--wide">
+                    <img src="public/images/04_Boca_do_Inferno.webp" alt="Atlantic coastline in Cascais" loading="lazy" />
+                  </div>
+                  <div class="image-frame image-frame--square">
+                    <img src="public/images/03_Praca_1920x1080.webp" alt="Community gathering in Cascais" loading="lazy" />
+                  </div>
+                  <div class="service-detail-card">
+                    <p class="service-detail-card__text" data-i18n="svc5.detail">
+                      Curated introductions, local gatherings, and cultural experiences that turn a new destination into a true home.
+                    </p>
+                    <button type="button" class="text-action-link" data-open-modal data-ritual="Conversa Inicial">
+                      <span data-i18n="cta.getInTouch">Get in touch!</span> <span>→</span>
                     </button>
                   </div>
                 </div>
@@ -634,7 +510,7 @@
     <section class="banner" id="experience">
       <div class="banner__media" data-parallax="-0.14">
         <img
-          src="public/images/Cascais_%20farol%20e%20%C3%A1guas%20turquesa-2.png"
+          src="public/images/Cascais_%20farol%20e%20%C3%A1guas%20turquesa-2.webp"
           alt="Farol de Santa Marta e Casa de Santa Maria junto às águas turquesa de Cascais"
           loading="lazy"
         />
@@ -645,188 +521,99 @@
         <div class="banner__lead">
           <span class="eyebrow eyebrow--light">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            CORAL COLLECTION
+            <span data-i18n="collection.eyebrow">CORAL COLLECTION</span>
           </span>
-          <h2 class="banner__title" data-reveal="lines">
-            Cada casa tem uma<br />
-            razão <em>para estar aqui.</em>
+          <h2 class="banner__title" data-reveal="lines" data-i18n-html="collection.title">
+            Coral <em>Collection.</em>
           </h2>
-          <p class="banner__desc" data-reveal="fade-up" data-delay="80">
-            Uma coleção de casas e oportunidades escolhidas a dedo, que conhecemos
-            e estudamos em profundidade. A arquitetura, a localização, a história
-            ou a forma de viver que proporcionam. Cada escolha tem um motivo. E
-            cada casa merece encontrar a pessoa certa.
+          <p class="banner__desc" data-reveal="fade-up" data-delay="80" data-i18n="collection.desc">
+            A curated collection of homes and real estate opportunities we know
+            and study in depth. The architecture, the location, the story, or the
+            lifestyle they offer. Every choice has a purpose—and every home deserves
+            to find the right person.
           </p>
         </div>
 
         <div class="banner__whisper" data-reveal="fade-up" data-delay="120">
-          <span class="banner__whisper-sub">
-            A coleção evolui ao longo do ano, com novas descobertas e oportunidades.
+          <span class="banner__whisper-sub" data-i18n="collection.sub">
+            The collection evolves throughout the year with new discoveries and opportunities.
           </span>
           <a href="collection.html" class="pill-btn pill-btn--light">
-            <span>Explorar a Collection</span>
+            <span data-i18n="collection.cta">Explore the Collection</span>
             <span class="pill-btn__circle" aria-hidden="true">→</span>
           </a>
         </div>
       </div>
     </section>
 
-    <!-- 5. LIGAÇÕES E COMUNIDADE -->
-    <section class="testimonials section-pad" id="testimonials">
+    <!-- 5. ABOUT US -->
+    <section class="about-closing section-pad" id="about-us">
       <div class="organic-flora organic-flora--banner-seam" data-parallax-box="0.07" aria-hidden="true">
         <img
-          src="public/images/img_fundo/Contorno%20floral%20verde-lim%C3%A3o-3.png"
+          src="public/images/img_fundo/Contorno%20floral%20verde-lim%C3%A3o-3.webp"
           alt=""
           loading="lazy"
         />
       </div>
       <div class="container">
-        <div class="testimonials__grid">
-          <div class="testimonials__left-col" data-reveal="fade-up">
+        <div class="about__intro-grid">
+          <div class="about__eyebrow-col" data-reveal="fade-up">
             <span class="eyebrow">
               <span class="eyebrow__dot" aria-hidden="true"></span>
-              LIGAÇÕES E COMUNIDADE
+              <span data-i18n="aboutClosing.eyebrow">ABOUT US</span>
             </span>
-          </div>
-
-          <div class="testimonials__center-col" data-reveal="fade-up" data-delay="80">
-            <blockquote class="testimonial-quote" id="testimonialQuoteBox">
-              <span class="testimonial-quote__mark" aria-hidden="true">“</span>
-              <p class="testimonial-quote__text" id="testimonialText">
-                Sentir-se em casa também passa por quem encontra. Uma nova etapa
-                ganha forma através das pessoas que passam a fazer parte dela.
-              </p>
-            </blockquote>
-
-            <div class="testimonials__footer-row">
-              <cite class="testimonial-author" id="testimonialAuthor">
-                Partilhamos uma rede cuidadosamente selecionada de parceiros,
-                profissionais e contactos locais para facilitar processos, criar
-                oportunidades e ajudá-lo a encontrar o seu lugar na comunidade.
-              </cite>
-
-              <div class="testimonial-controls" aria-label="Navegação Comunidade">
-                <button
-                  type="button"
-                  class="ctrl-arrow"
-                  id="prevTestimonial"
-                  aria-label="Anterior"
-                >
-                  ←
-                </button>
-                <span class="testimonial-counter" id="testimonialCounter">01 / 03</span>
-                <button
-                  type="button"
-                  class="ctrl-arrow"
-                  id="nextTestimonial"
-                  aria-label="Seguinte"
-                >
-                  →
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. SOBRE AS FUNDADORAS -->
-    <section class="faq section-pad" id="faq">
-      <div class="container">
-        <div class="faq__grid">
-          <div class="faq__title-col" data-reveal="fade-up">
-            <span class="eyebrow">
-              <span class="eyebrow__dot" aria-hidden="true"></span>
-              SOBRE AS FUNDADORAS
-            </span>
-            <h2 class="faq__heading">
-              Duas mulheres.<br />
-              Uma visão partilhada.
-            </h2>
-            <p class="body-muted faq__lead">
-              Conheça Anne e Constança e a visão que dá origem à Coral:
-              acompanhar cada pessoa com proximidade, conhecer o território em
-              profundidade e criar ligações com significado.
-            </p>
             <div class="faq__cta-wrap">
-              <a href="fundadoras.html" class="pill-btn pill-btn--dark">
-                <span>Conhecer a nossa história</span>
+              <a href="a-coral.html" class="pill-btn pill-btn--dark">
+                <span data-i18n="founders.cta">Discover our story</span>
                 <span class="pill-btn__circle" aria-hidden="true">→</span>
               </a>
             </div>
           </div>
 
-          <div class="faq__list" id="faqList">
-            <div class="faq-item is-open" data-faq-item>
-              <button type="button" class="faq-item__trigger" aria-expanded="true">
-                <span class="faq-item__question">Quem são a Anne e a Constança?</span>
-                <span class="faq-item__icon" aria-hidden="true">›</span>
-              </button>
-              <div class="faq-item__panel">
-                <p class="faq-item__answer">
-                  Duas mulheres ligadas por uma visão partilhada: acompanhar cada
-                  pessoa com proximidade, conhecer o território em profundidade e
-                  criar ligações com significado entre quem chega e Portugal.
-                </p>
-              </div>
-            </div>
-
-            <div class="faq-item" data-faq-item>
-              <button type="button" class="faq-item__trigger" aria-expanded="false">
-                <span class="faq-item__question">Porquê especial atenção a Cascais e Lisboa?</span>
-                <span class="faq-item__icon" aria-hidden="true">›</span>
-              </button>
-              <div class="faq-item__panel">
-                <p class="faq-item__answer">
-                  São territórios que conhecemos e estudamos rua a rua, desde a
-                  arquitetura e a luz de cada bairro ao ritmo de vida das escolas,
-                  comunidades e oportunidades fora do circuito óbvio.
-                </p>
-              </div>
-            </div>
-
-            <div class="faq-item" data-faq-item>
-              <button type="button" class="faq-item__trigger" aria-expanded="false">
-                <span class="faq-item__question">Como começa o acompanhamento na Coral?</span>
-                <span class="faq-item__icon" aria-hidden="true">›</span>
-              </button>
-              <div class="faq-item__panel">
-                <p class="faq-item__answer">
-                  Tudo começa numa conversa tranquila. Primeiro, conhecemos quem
-                  chega, a sua forma de viver e as suas prioridades. Só depois
-                  desenhamos o percurso certo.
-                </p>
-              </div>
-            </div>
-
-            <div class="faq-item" data-faq-item>
-              <button type="button" class="faq-item__trigger" aria-expanded="false">
-                <span class="faq-item__question">Como funciona a Coral Collection?</span>
-                <span class="faq-item__icon" aria-hidden="true">›</span>
-              </button>
-              <div class="faq-item__panel">
-                <p class="faq-item__answer">
-                  É uma seleção viva de casas e oportunidades escolhidas a dedo ao
-                  longo do ano, avaliadas pela arquitetura, localização, história
-                  e pela forma de viver que proporcionam.
-                </p>
-              </div>
-            </div>
-
-            <div class="faq-item" data-faq-item>
-              <button type="button" class="faq-item__trigger" aria-expanded="false">
-                <span class="faq-item__question">Trabalham também com parceiros jurídicos e locais?</span>
-                <span class="faq-item__icon" aria-hidden="true">›</span>
-              </button>
-              <div class="faq-item__panel">
-                <p class="faq-item__answer">
-                  Sim. Partilhamos uma rede cuidadosamente selecionada de
-                  parceiros, profissionais e contactos locais para agilizar
-                  documentação, processos burocráticos e integração na comunidade.
-                </p>
-              </div>
+          <div class="about__statement-col">
+            <h2 class="editorial-statement" data-reveal="lines" data-i18n-html="aboutClosing.heading">
+              We're connectors. Problem-solvers.<br />
+              <em>People who make things happen.</em>
+            </h2>
+            <div class="about-closing__body" data-reveal="fade-up" data-delay="80">
+              <p class="body-muted" data-i18n="aboutClosing.p1">
+                Coral Living is an international consultancy built on the belief that the right connections make all the difference.
+              </p>
+              <p class="body-muted" data-i18n="aboutClosing.p2">
+                We bridge the gap between people, places, businesses, and opportunities, bringing together trusted partners and tailored solutions.
+              </p>
+              <p class="body-muted" data-i18n="aboutClosing.p3">
+                From real estate and relocation to international business and lifestyle, we connect, coordinate, and guide.
+              </p>
+                            <p class="about-closing__tagline" data-i18n="aboutClosing.tagline">
+                Different needs. One trusted connection.
+              </p>
             </div>
           </div>
+        </div>
+
+        <div class="founders-split about-founders-preview">
+          <article class="founder-card" data-reveal="fade-up">
+            <div class="founder-card__photo">
+              <img src="public/images/anne.webp" alt="Anne — Co-founder of Coral Living" loading="lazy" />
+            </div>
+            <span class="founder-card__role" data-i18n="founders.role">CO-FOUNDER · CORAL LIVING</span>
+            <h3 class="founder-card__name">Anne</h3>
+            <p class="body-muted" data-i18n="founders.anneBio">
+              With a keen eye for how each person inhabits a space and experiences a transition, Anne brings closeness, cultural fluency, and a thoughtful understanding of every client's priorities.
+            </p>
+          </article>
+
+          <article class="founder-card" data-reveal="fade-up" data-delay="120">
+            <div class="founder-card__photo">
+              <img src="public/images/constanca.webp" alt="Constança — Co-founder of Coral Living" loading="lazy" />
+            </div>
+            <span class="founder-card__role" data-i18n="founders.role">CO-FOUNDER · CORAL LIVING</span>
+            <h3 class="founder-card__name">Constança</h3>
+            <p class="body-muted" data-i18n="founders.constancaBio">
+              With deep knowledge of Cascais and Lisbon, Constança combines real estate judgement, process rigour, and a trusted network of local and international relationships built over years.
+            </p>
+          </article>
         </div>
       </div>
     </section>
@@ -836,7 +623,7 @@
   <footer class="site-footer" id="footer">
     <div class="organic-flora organic-flora--footer-seam" data-parallax-box="-0.06" aria-hidden="true">
       <img
-        src="public/images/img_fundo/Flor%20esbo%C3%A7ada%20amarelo-lima%20com%20ramo%20sinuoso-2%20(1).png"
+        src="public/images/img_fundo/Flor%20esbo%C3%A7ada%20amarelo-lima%20com%20ramo%20sinuoso-2%20(1).webp"
         alt=""
         loading="lazy"
       />
@@ -846,20 +633,16 @@
         <div class="footer__cta-col" data-reveal="fade-up">
           <span class="eyebrow eyebrow--light">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            CONTACTO
+            <span data-i18n="footer.eyebrow">GET IN TOUCH</span>
           </span>
-          <h2 class="footer__heading">
-            O que gostaria de<br />
-            construir em <em>Portugal?</em>
-          </h2>
-          <p class="footer__lead">
-            Conte-nos o que procura, o que imagina e o que precisa de esclarecer.
-            O primeiro passo é conhecermo-nos.
+          <p class="footer__lead" data-i18n="footer.lead">
+            Tell us what you are looking for, what you envision, and what you need
+            to clarify. The first step is getting to know each other.
           </p>
 
           <div class="footer__cta-actions">
             <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conversa Inicial">
-              <span>Fale connosco</span>
+              <span data-i18n="cta.getInTouch">Get in touch!</span>
               <span class="pill-btn__circle" aria-hidden="true">→</span>
             </button>
           </div>
@@ -874,7 +657,7 @@
 
         <div class="footer__info-grid" data-reveal="fade-up" data-delay="120">
           <div class="footer-info-block">
-            <span class="footer-info-block__label">TERRITÓRIO</span>
+            <span class="footer-info-block__label" data-i18n="footer.territoryLabel">TERRITORY</span>
             <p class="footer-info-block__value">
               Cascais &amp; Lisboa<br />
               Portugal
@@ -882,7 +665,7 @@
           </div>
 
           <div class="footer-info-block">
-            <span class="footer-info-block__label">CONTACTO DIRETO</span>
+            <span class="footer-info-block__label" data-i18n="footer.contactLabel">DIRECT CONTACT</span>
             <p class="footer-info-block__value">
               <a href="mailto:ola@coralportugal.pt">ola@coralportugal.pt</a><br />
               <a href="tel:+351210000000">+351 210 000 000</a>
@@ -890,13 +673,13 @@
           </div>
 
           <div class="footer-info-block">
-            <span class="footer-info-block__label">ATENDIMENTO</span>
-            <p class="footer-info-block__value">Segunda a Sexta</p>
+            <span class="footer-info-block__label" data-i18n="footer.hoursLabel">AVAILABILITY</span>
+            <p class="footer-info-block__value" data-i18n="footer.daysValue">Monday to Friday</p>
           </div>
 
           <div class="footer-info-block">
-            <span class="footer-info-block__label">HORÁRIO</span>
-            <p class="footer-info-block__value">09:00 às 19:00</p>
+            <span class="footer-info-block__label" data-i18n="footer.scheduleLabel">HOURS</span>
+            <p class="footer-info-block__value">09:00 – 19:00</p>
           </div>
         </div>
       </div>
@@ -904,7 +687,7 @@
       <div class="footer__bottom">
         <a href="#hero" class="brand brand--footer" aria-label="Coral Living Topo">
           <img
-            src="logo.png"
+            src="logo.webp"
             alt="Coral Living"
             class="brand__logo brand__logo--footer"
           />
@@ -912,14 +695,13 @@
 
         <p class="footer__copyright">© 2026 Coral. Todos os direitos reservados.</p>
 
-        <nav class="footer__nav" aria-label="Navegação Rodapé">
-          <a href="a-coral.html">A Coral</a>
-          <a href="servicos.html">Serviços</a>
-          <a href="collection.html">Collection</a>
-          <a href="comunidade.html">Comunidade</a>
-          <a href="cascais-lisboa.html">Cascais &amp; Lisboa</a>
-          <a href="fundadoras.html">Fundadoras</a>
-          <a href="#hero">Topo ↑</a>
+        <nav class="footer__nav" aria-label="Footer Navigation">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="a-coral.html" data-i18n="nav.about">About Us</a>
+          <a href="servicos.html" data-i18n="nav.services">Our Services</a>
+          <a href="collection.html" data-i18n="nav.collection">Coral Collection</a>
+          <a href="comunidade.html" data-i18n="nav.business">Business Connections</a>
+          <a href="#hero" data-i18n="nav.top">Top ↑</a>
         </nav>
       </div>
     </div>
@@ -932,43 +714,43 @@
       <button type="button" class="sanctuary-modal__close" data-close-modal aria-label="Fechar janela">✕</button>
       <span class="eyebrow">
         <span class="eyebrow__dot" aria-hidden="true"></span>
-        CORAL · CASCAIS &amp; LISBOA
+        <span data-i18n="modal.eyebrow">CORAL · INTERNATIONAL CONSULTANCY</span>
       </span>
-      <h3 class="sanctuary-modal__title" id="modalTitle">
-        O primeiro passo é <em>conhecermo-nos.</em>
+      <h3 class="sanctuary-modal__title" id="modalTitle" data-i18n-html="modal.title">
+        The first step is <em>getting to know each other.</em>
       </h3>
-      <p class="sanctuary-modal__desc">
-        Conte-nos o que procura, o que imagina e o que precisa de esclarecer.
-        A Anne e a Constança respondem pessoalmente.
+      <p class="sanctuary-modal__desc" data-i18n="modal.desc">
+        Tell us what you are looking for, what you envision, and what you need
+        to clarify. Anne and Constança reply personally.
       </p>
 
       <form class="sanctuary-form" id="sanctuaryForm">
         <div class="sanctuary-form__field">
-          <label for="guestName">Nome completo</label>
+          <label for="guestName" data-i18n="modal.nameLabel">Full name</label>
           <input type="text" id="guestName" name="guestName" placeholder="Mariana Silva" required />
         </div>
         <div class="sanctuary-form__field">
-          <label for="guestEmail">Endereço de email</label>
-          <input type="email" id="guestEmail" name="guestEmail" placeholder="mariana@exemplo.pt" required />
+          <label for="guestEmail" data-i18n="modal.emailLabel">Email address</label>
+          <input type="email" id="guestEmail" name="guestEmail" placeholder="mariana@example.com" required />
         </div>
         <div class="sanctuary-form__field">
-          <label for="guestRitual">Em que etapa podemos ajudar?</label>
+          <label for="guestRitual" data-i18n="modal.topicLabel">How can we help?</label>
           <select id="guestRitual" name="guestRitual">
-            <option value="Conversa Inicial">Conversa Inicial</option>
-            <option value="Serviços Coral">Conhecer os serviços</option>
-            <option value="Relocation">Relocation</option>
-            <option value="Compra">Compra</option>
-            <option value="Venda">Venda</option>
-            <option value="Arrendamento">Arrendamento</option>
-            <option value="Investimento">Investimento</option>
-            <option value="Concierge">Concierge</option>
-            <option value="Rede de parceiros">Rede de parceiros</option>
-            <option value="Coral Collection">Explorar a Collection</option>
-            <option value="Conhecer Anne e Constança">Conhecer a nossa história</option>
+            <option value="Conversa Inicial" data-i18n="modal.optInitial">Initial Conversation</option>
+            <option value="Serviços Coral" data-i18n="modal.optServices">Explore Our Services</option>
+            <option value="Relocation" data-i18n="modal.optRelocation">Relocation</option>
+            <option value="Compra" data-i18n="modal.optBuy">Buying</option>
+            <option value="Venda" data-i18n="modal.optSell">Selling</option>
+            <option value="Arrendamento" data-i18n="modal.optRent">Renting</option>
+            <option value="Investimento" data-i18n="modal.optInvest">Investment</option>
+            <option value="Concierge" data-i18n="modal.optConcierge">Concierge</option>
+            <option value="Rede de parceiros" data-i18n="modal.optBusiness">Business Connections</option>
+            <option value="Coral Collection" data-i18n="modal.optCollection">Explore Coral Collection</option>
+            <option value="Conhecer Anne e Constança" data-i18n="modal.optAbout">About Us &amp; Founders</option>
           </select>
         </div>
         <button type="submit" class="pill-btn pill-btn--dark">
-          <span>Enviar mensagem</span>
+          <span data-i18n="modal.submit">Send message</span>
           <span class="pill-btn__circle" aria-hidden="true">→</span>
         </button>
         <p class="sanctuary-form__status" id="formStatus" role="status" aria-live="polite"></p>
@@ -978,6 +760,7 @@
 
   <!-- Lenis Smooth Scrolling Library -->
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

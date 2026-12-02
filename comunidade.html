@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ligações e Comunidade | Coral Living Portugal</title>
+  <title data-i18n="bc.metaTitle">Business Connections | Coral Living</title>
   <meta
     name="description"
     content="Sentir-se em casa também passa por quem encontra. A rede selecionada de parceiros, profissionais e contactos locais da Coral."
@@ -26,29 +26,35 @@
   <div class="scroll-progress" aria-hidden="true">
     <div class="scroll-progress__bar" id="scrollProgressBar"></div>
   </div>
-
-  <header class="site-header" id="siteHeader">
+  <header class="site-header site-header--centered" id="siteHeader">
     <div class="site-header__inner container">
-      <a href="index.html" class="brand" aria-label="Coral Living Início">
-        <img src="logo.png" alt="Coral Living" class="brand__logo" />
-      </a>
-
-      <nav class="site-nav" aria-label="Navegação Principal">
-        <a href="a-coral.html" class="site-nav__link">A Coral</a>
-        <a href="servicos.html" class="site-nav__link">Serviços</a>
-        <a href="collection.html" class="site-nav__link">Collection</a>
-        <a href="comunidade.html" class="site-nav__link is-active">Comunidade</a>
+      <nav class="site-header__left" aria-label="Primary Navigation Left">
+        <a href="a-coral.html" class="site-nav__link" data-i18n="nav.about">About Us</a>
+        <a href="servicos.html" class="site-nav__link" data-i18n="nav.services">Our Services</a>
       </nav>
 
+      <a href="index.html" class="brand" aria-label="Coral Living Home">
+        <img src="logo.webp" alt="Coral Living" class="brand__logo" />
+      </a>
+
       <div class="site-header__actions">
-        <a href="cascais-lisboa.html" class="header-meta-link">Cascais &amp; Lisboa</a>
-        <a href="fundadoras.html" class="header-meta-link">Fundadoras</a>
-        <button type="button" class="header-tour-btn" data-open-modal data-ritual="Rede de parceiros">
-          <span>Vamos conversar</span>
+        <nav class="site-nav--right" aria-label="Primary Navigation Right">
+          <a href="collection.html" class="site-nav__link" data-i18n="nav.collection">Coral Collection</a>
+          <a href="comunidade.html" class="site-nav__link is-active" data-i18n="nav.business">Business Connections</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn is-active" data-lang-btn="en">EN</button>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-switch__btn" data-lang-btn="pt">PT</button>
+        </div>
+
+        <button type="button" class="header-tour-btn" data-open-modal data-ritual="Conversa Inicial">
+          <span data-i18n="cta.getInTouch">Get in touch!</span>
           <span class="arrow-ne" aria-hidden="true">↗</span>
         </button>
 
-        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-expanded="false">
           <span></span>
           <span></span>
         </button>
@@ -57,26 +63,29 @@
   </header>
 
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
-    <nav class="mobile-drawer__nav" aria-label="Navegação Mobile">
-      <a href="a-coral.html" class="mobile-drawer__link">A Coral</a>
-      <a href="servicos.html" class="mobile-drawer__link">Serviços</a>
-      <a href="collection.html" class="mobile-drawer__link">Collection</a>
-      <a href="comunidade.html" class="mobile-drawer__link">Comunidade</a>
-      <a href="cascais-lisboa.html" class="mobile-drawer__link">Cascais &amp; Lisboa</a>
-      <a href="fundadoras.html" class="mobile-drawer__link">Fundadoras</a>
-      <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Rede de parceiros">
-        <span>Vamos conversar</span>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="index.html" class="mobile-drawer__link" data-i18n="nav.home">Home</a>
+      <a href="a-coral.html" class="mobile-drawer__link" data-i18n="nav.about">About Us</a>
+      <a href="servicos.html" class="mobile-drawer__link" data-i18n="nav.services">Our Services</a>
+      <a href="collection.html" class="mobile-drawer__link" data-i18n="nav.collection">Coral Collection</a>
+      <a href="comunidade.html" class="mobile-drawer__link" data-i18n="nav.business">Business Connections</a>
+      <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conversa Inicial">
+        <span data-i18n="cta.getInTouch">Get in touch!</span>
         <span class="pill-btn__icon">↗</span>
       </button>
+      <div class="lang-switch lang-switch--drawer" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-switch__btn is-active" data-lang-btn="en">EN</button>
+        <span class="lang-switch__sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-switch__btn" data-lang-btn="pt">PT</button>
+      </div>
     </nav>
   </div>
-
   <main>
     <section class="subpage-hero">
       <div class="hero__media" data-parallax="-0.16">
         <img
-          src="public/images/05_Praca.jpg"
-          alt="Praça central e vida comunitária em Cascais"
+          src="public/images/05_Praca.webp"
+          alt="Coral Business Connections"
           class="hero__img"
         />
         <div class="hero__scrim" aria-hidden="true"></div>
@@ -86,24 +95,22 @@
         <div>
           <span class="eyebrow eyebrow--light">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            LIGAÇÕES E COMUNIDADE
+            <span data-i18n="bc.eyebrow">CORAL BUSINESS CONNECTIONS</span>
           </span>
-          <h1 class="subpage-hero__title">
-            Sentir-se em casa<br />
-            também passa por <em>quem encontra.</em>
+          <h1 class="subpage-hero__title" data-i18n-html="bc.heroTitle">
+            Connecting Businesses.<br />
+            <em>Creating Opportunities.</em>
           </h1>
         </div>
 
         <div class="subpage-hero__aside">
-          <p class="hero__subtitle">
-            Uma nova etapa ganha forma através das pessoas que passam a fazer
-            parte dela. Partilhamos uma rede cuidadosamente selecionada de
-            parceiros, profissionais e contactos locais.
+          <p class="hero__subtitle" data-i18n="bc.heroSubtitle">
+            We connect buyers, sellers, investors, and businesses across industries and international markets.
           </p>
-          <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Rede de parceiros">
-            <span>Conectar com a rede</span>
+          <a href="#connect-form" class="pill-btn pill-btn--light">
+            <span data-i18n="cta.getInTouch">Get in touch!</span>
             <span class="pill-btn__circle" aria-hidden="true">→</span>
-          </button>
+          </a>
         </div>
       </div>
     </section>
@@ -111,7 +118,7 @@
     <section class="section-pad">
       <div class="organic-flora organic-flora--subpage-top-left" data-parallax-box="0.06" aria-hidden="true">
         <img
-          src="public/images/img_fundo/Contorno%20floral%20verde-lim%C3%A3o-3.png"
+          src="public/images/img_fundo/Contorno%20floral%20verde-lim%C3%A3o-3.webp"
           alt=""
           loading="lazy"
         />
@@ -121,92 +128,265 @@
           <div class="about__eyebrow-col" data-reveal="fade-up">
             <span class="eyebrow">
               <span class="eyebrow__dot" aria-hidden="true"></span>
-              REDE DE CONFIANÇA
+              <span data-i18n="bc.whatEyebrow">WHAT WE CONNECT</span>
             </span>
           </div>
           <div class="about__statement-col">
-            <h2 class="editorial-statement" data-reveal="lines">
-              Ligações escolhidas para facilitar processos, criar
-              <em>oportunidades</em> e ajudá-lo a encontrar o seu lugar na
-              comunidade.
+            <h2 class="editorial-statement" data-reveal="lines" data-i18n-html="bc.statement">
+              The right connection <em>changes everything.</em>
             </h2>
+            <p class="body-muted" style="margin-top: 1.35rem; max-width: 42rem;" data-i18n="bc.introBody">
+              Whether you're looking to acquire a business, find a supplier, explore investment opportunities, or establish strategic partnerships, Coral connects you with the right people and opportunities.
+            </p>
           </div>
         </div>
 
         <div class="pillars-grid pillars-grid--four" data-reveal="fade-up">
           <article class="pillar-card">
             <span class="pillar-card__index">01</span>
-            <h3 class="pillar-card__title">Jurídico, fiscal e vistos</h3>
-            <p class="body-muted">
-              Advogados e consultores fiscais habituados a acompanhar processos de
-              residência, aquisições patrimoniais e enquadramentos internacionais.
+            <h3 class="pillar-card__title" data-i18n="bc.p1.title">Business Acquisitions</h3>
+            <p class="body-muted" data-i18n="bc.p1.desc">
+              Connecting potential buyers with business owners and acquisition opportunities.
             </p>
           </article>
 
           <article class="pillar-card">
             <span class="pillar-card__index">02</span>
-            <h3 class="pillar-card__title">Arquitetura e interiores</h3>
-            <p class="body-muted">
-              Ateliês locais, engenheiros e artesãos portugueses para transformar
-              cada casa de acordo com o seu ritmo e sensibilidade.
+            <h3 class="pillar-card__title" data-i18n="bc.p2.title">Global Sourcing</h3>
+            <p class="body-muted" data-i18n="bc.p2.desc">
+              Connecting businesses with suppliers, manufacturers, and sourcing opportunities.
             </p>
           </article>
 
           <article class="pillar-card">
             <span class="pillar-card__index">03</span>
-            <h3 class="pillar-card__title">Família e educação</h3>
-            <p class="body-muted">
-              Aproximação direta a colégios internacionais e portugueses, clubes
-              desportivos e projetos de integração familiar em Cascais e Lisboa.
+            <h3 class="pillar-card__title" data-i18n="bc.p3.title">Investment Opportunities</h3>
+            <p class="body-muted" data-i18n="bc.p3.desc">
+              Facilitating connections around investment and asset acquisition opportunities.
             </p>
           </article>
 
           <article class="pillar-card">
             <span class="pillar-card__index">04</span>
-            <h3 class="pillar-card__title">Vida local e cultura</h3>
-            <p class="body-muted">
-              Apresentações genuínas a quem dinamiza a vida cultural, náutica,
-              gastronómica e empreendedora do território.
+            <h3 class="pillar-card__title" data-i18n="bc.p4.title">Strategic Partnerships</h3>
+            <p class="body-muted" data-i18n="bc.p4.desc">
+              Bringing together businesses and professionals with complementary goals.
             </p>
           </article>
         </div>
       </div>
     </section>
 
-    <section class="testimonials section-pad" style="padding-top: 0;">
+    <section class="bc-connect section-pad" id="connect-form">
       <div class="container">
-        <div class="testimonials__grid">
-          <div class="testimonials__left-col" data-reveal="fade-up">
-            <span class="eyebrow">
-              <span class="eyebrow__dot" aria-hidden="true"></span>
-              VOZES DA COMUNIDADE
-            </span>
-          </div>
+        <div class="bc-connect__intro" data-reveal="fade-up">
+          <span class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span data-i18n="bc.connectEyebrow">LET'S CONNECT</span>
+          </span>
+          <h2 class="section-heading" data-i18n="bc.connectTitle">
+            Looking for an opportunity? Or bringing one to the table?
+          </h2>
+          <p class="body-muted" data-i18n="bc.connectSub">
+            Tell us what you're looking for. We'll explore the right connections.
+          </p>
+        </div>
 
-          <div class="testimonials__center-col" data-reveal="fade-up" data-delay="80">
-            <blockquote class="testimonial-quote" id="testimonialQuoteBox">
-              <span class="testimonial-quote__mark" aria-hidden="true">“</span>
-              <p class="testimonial-quote__text" id="testimonialText">
-                Sentir-se em casa também passa por quem encontra. Uma nova etapa
-                ganha forma através das pessoas que passam a fazer parte dela.
-              </p>
-            </blockquote>
-
-            <div class="testimonials__footer-row">
-              <cite class="testimonial-author" id="testimonialAuthor">
-                Partilhamos uma rede cuidadosamente selecionada de parceiros,
-                profissionais e contactos locais para facilitar processos, criar
-                oportunidades e ajudá-lo a encontrar o seu lugar na comunidade.
-              </cite>
-
-              <div class="testimonial-controls" aria-label="Navegação Comunidade">
-                <button type="button" class="ctrl-arrow" id="prevTestimonial" aria-label="Anterior">←</button>
-                <span class="testimonial-counter" id="testimonialCounter">01 / 03</span>
-                <button type="button" class="ctrl-arrow" id="nextTestimonial" aria-label="Seguinte">→</button>
-              </div>
-            </div>
+        <!-- Selector: How can we connect you? -->
+        <div class="bc-switcher" data-reveal="fade-up">
+          <h3 class="bc-switcher__title" data-i18n="bc.switcherTitle">How can we connect you?</h3>
+          <div class="bc-switcher__options" role="radiogroup" aria-label="Connection type">
+            <label class="bc-radio-card is-selected" id="optSeekingLabel">
+              <input type="radio" name="bcMode" value="seeking" checked />
+              <span data-i18n="bc.optSeeking">I'm looking for an opportunity / supplier</span>
+            </label>
+            <label class="bc-radio-card" id="optOfferingLabel">
+              <input type="radio" name="bcMode" value="offering" />
+              <span data-i18n="bc.optOffering">I have an opportunity / business to offer</span>
+            </label>
           </div>
         </div>
+
+        <!-- Form A: Looking for an opportunity / supplier -->
+        <div class="bc-form-card" id="bcFormSeekingCard">
+          <span class="bc-form-card__eyebrow">CORAL LIVING · BUSINESS CONNECTIONS</span>
+          <h3 class="bc-form-card__title" data-i18n="bc.formA.title">Let's Find the Right Connection.</h3>
+          <p class="bc-form-card__sub" data-i18n="bc.formA.sub">
+            Tell us what you're looking for. We'll explore the right opportunities, partners, and connections for your business.
+          </p>
+
+          <form class="bc-form-grid" id="bcFormSeeking">
+            <div class="bc-field bc-field--full">
+              <label for="seekName" data-i18n="bc.field.fullName">Full Name *</label>
+              <input type="text" id="seekName" placeholder="Your full name" required />
+            </div>
+
+            <div class="bc-field bc-field--full">
+              <label for="seekCompany" data-i18n="bc.field.company">Company / Organization</label>
+              <input type="text" id="seekCompany" placeholder="Company name" />
+            </div>
+
+            <div class="bc-field">
+              <label for="seekEmail" data-i18n="bc.field.email">Email Address *</label>
+              <input type="email" id="seekEmail" placeholder="name@company.com" required />
+            </div>
+
+            <div class="bc-field">
+              <label for="seekCountry" data-i18n="bc.field.country">Country *</label>
+              <input type="text" id="seekCountry" placeholder="Country" required />
+            </div>
+
+            <div class="bc-field bc-field--full">
+              <label for="seekType" data-i18n="bc.formA.lookingFor">What are you looking for? *</label>
+              <select id="seekType" required>
+                <option value="" disabled selected>Select an opportunity type</option>
+                <option value="Business Acquisition">Business Acquisition</option>
+                <option value="Global Sourcing / Supplier">Global Sourcing / Supplier</option>
+                <option value="Investment Opportunity">Investment Opportunity</option>
+                <option value="Strategic Partnership">Strategic Partnership</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="bc-field bc-field--full">
+              <label for="seekBudget" data-i18n="bc.formA.budget">Estimated Budget / Transaction Value</label>
+              <input type="text" id="seekBudget" placeholder="e.g. €500,000 – €1,000,000" />
+            </div>
+
+            <div class="bc-field bc-field--full">
+              <label for="seekTimeline" data-i18n="bc.formA.timeline">Expected Timeline</label>
+              <select id="seekTimeline">
+                <option value="" disabled selected>Select a timeframe</option>
+                <option value="Immediate (1–3 months)">Immediate (1–3 months)</option>
+                <option value="Medium term (3–6 months)">Medium term (3–6 months)</option>
+                <option value="Long term (6–12+ months)">Long term (6–12+ months)</option>
+                <option value="Flexible">Flexible</option>
+              </select>
+            </div>
+
+            <div class="bc-field bc-field--full">
+              <label for="seekDetails" data-i18n="bc.formA.details">Tell Us More About Your Requirements *</label>
+              <textarea id="seekDetails" placeholder="Describe what you're looking for, preferred markets, quantities, specifications, or any relevant details..." required></textarea>
+            </div>
+
+            <label class="bc-checkbox">
+              <input type="checkbox" required />
+              <span data-i18n="bc.formA.consent">
+                I agree to the processing of my personal data for the purpose of responding to my inquiry, in accordance with the Privacy Policy.
+              </span>
+            </label>
+
+            <div class="bc-form-actions">
+              <button type="submit" class="pill-btn pill-btn--dark">
+                <span data-i18n="bc.formA.submit">Submit Inquiry</span>
+                <span class="pill-btn__circle" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </form>
+
+          <div class="bc-confirmation" id="bcConfirmSeeking" role="status" aria-live="polite">
+            <h4 class="bc-confirmation__title" data-i18n="bc.confirmA.title">Thank You for Reaching Out.</h4>
+            <p data-i18n="bc.confirmA.p1">Your inquiry has been received.</p>
+            <p data-i18n="bc.confirmA.p2">Our team will review your requirements and get back to you to explore potential opportunities and connections.</p>
+            <span class="bc-confirmation__sig">CORAL LIVING · Connecting People, Businesses &amp; Opportunities.</span>
+          </div>
+        </div>
+
+        <!-- Form B: I have an opportunity / business to offer -->
+        <div class="bc-form-card" id="bcFormOfferingCard" hidden>
+          <span class="bc-form-card__eyebrow">CORAL LIVING · BUSINESS CONNECTIONS</span>
+          <h3 class="bc-form-card__title" data-i18n="bc.formB.title">Present Your Opportunity.</h3>
+          <p class="bc-form-card__sub" data-i18n="bc.formB.sub">
+            Have a business, asset, product, or service to offer? Share your opportunity with us and let's explore the right connections.
+          </p>
+
+          <form class="bc-form-grid" id="bcFormOffering">
+            <div class="bc-field bc-field--full">
+              <label for="offerName" data-i18n="bc.field.fullName">Full Name *</label>
+              <input type="text" id="offerName" placeholder="Your full name" required />
+            </div>
+
+            <div class="bc-field bc-field--full">
+              <label for="offerCompany" data-i18n="bc.field.company">Company / Organization</label>
+              <input type="text" id="offerCompany" placeholder="Company name" />
+            </div>
+
+            <div class="bc-field">
+              <label for="offerEmail" data-i18n="bc.field.email">Email Address *</label>
+              <input type="email" id="offerEmail" placeholder="name@company.com" required />
+            </div>
+
+            <div class="bc-field">
+              <label for="offerCountry" data-i18n="bc.field.country">Country *</label>
+              <input type="text" id="offerCountry" placeholder="Country" required />
+            </div>
+
+            <div class="bc-field bc-field--full">
+              <label for="offerRole" data-i18n="bc.formB.role">Your Relationship to the Opportunity *</label>
+              <select id="offerRole" required>
+                <option value="" disabled selected>Select your role</option>
+                <option value="Owner / Founder">Owner / Founder</option>
+                <option value="Authorized Representative / Broker">Authorized Representative / Broker</option>
+                <option value="Partner / Advisor">Partner / Advisor</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <h4 class="bc-subhead" data-i18n="bc.formB.detailsHeading">Opportunity Details</h4>
+
+            <div class="bc-field bc-field--full">
+              <label for="offerType" data-i18n="bc.formB.offeringType">What Are You Offering? *</label>
+              <select id="offerType" required>
+                <option value="" disabled selected>Select opportunity type</option>
+                <option value="Business for Sale">Business for Sale</option>
+                <option value="Real Estate / Asset">Real Estate / Asset</option>
+                <option value="Product / Manufacturing / Supply">Product / Manufacturing / Supply</option>
+                <option value="Investment / Joint Venture">Investment / Joint Venture</option>
+                <option value="Strategic Partnership">Strategic Partnership</option>
+              </select>
+            </div>
+
+            <div class="bc-field bc-field--full">
+              <label for="offerSector" data-i18n="bc.formB.sector">Industry / Sector *</label>
+              <input type="text" id="offerSector" placeholder="e.g. Real Estate, Construction, Food Production" required />
+            </div>
+
+            <div class="bc-field bc-field--full">
+              <label for="offerPrice" data-i18n="bc.formB.price">Asking Price / Estimated Transaction Value</label>
+              <input type="text" id="offerPrice" placeholder="e.g. €2,000,000 / Price upon request" />
+            </div>
+
+            <div class="bc-field bc-field--full">
+              <label for="offerDesc" data-i18n="bc.formB.describe">Describe Your Opportunity *</label>
+              <textarea id="offerDesc" placeholder="Tell us about your business, asset, products, production capacity, location, target markets, or partnership proposal..." required></textarea>
+            </div>
+
+            <label class="bc-checkbox">
+              <input type="checkbox" required />
+              <span data-i18n="bc.formB.consent">
+                I agree to the processing of my personal data for the purpose of reviewing and responding to my submission, in accordance with the Privacy Policy.
+              </span>
+            </label>
+
+            <div class="bc-form-actions">
+              <button type="submit" class="pill-btn pill-btn--dark">
+                <span data-i18n="bc.formB.submit">Submit Opportunity</span>
+                <span class="pill-btn__circle" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </form>
+
+          <div class="bc-confirmation" id="bcConfirmOffering" role="status" aria-live="polite">
+            <h4 class="bc-confirmation__title" data-i18n="bc.confirmB.title">Thank You for Sharing Your Opportunity.</h4>
+            <p data-i18n="bc.confirmB.p1">Your submission has been received.</p>
+            <p data-i18n="bc.confirmB.p2">Our team will review the information provided and contact you if we identify a potential fit within our network.</p>
+            <span class="bc-confirmation__sig">CORAL LIVING · Connecting Businesses. Creating Opportunities.</span>
+          </div>
+        </div>
+
+        <p class="bc-disclaimer" data-i18n="bc.disclaimer">
+          "All opportunities are subject to preliminary review. Submission does not guarantee representation, introduction, or transaction. Confidential information should only be shared following an appropriate agreement."
+        </p>
       </div>
     </section>
   </main>
@@ -214,7 +394,7 @@
   <footer class="site-footer" id="footer">
     <div class="organic-flora organic-flora--footer-seam" data-parallax-box="-0.06" aria-hidden="true">
       <img
-        src="public/images/img_fundo/Flor%20elegante%20em%20linhas%20verde-lim%C3%A3o-4.png"
+        src="public/images/img_fundo/Flor%20elegante%20em%20linhas%20verde-lim%C3%A3o-4.webp"
         alt=""
         loading="lazy"
       />
@@ -223,7 +403,6 @@
       <div class="footer__top">
         <div class="footer__cta-col" data-reveal="fade-up">
           <span class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>CONTACTO</span>
-          <h2 class="footer__heading">O que gostaria de<br />construir em <em>Portugal?</em></h2>
           <p class="footer__lead">Conte-nos o que procura, o que imagina e o que precisa de esclarecer. O primeiro passo é conhecermo-nos.</p>
           <div class="footer__cta-actions">
             <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Rede de parceiros">
@@ -240,15 +419,14 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <a href="index.html" class="brand brand--footer" aria-label="Coral Living Início"><img src="logo.png" alt="Coral Living" class="brand__logo brand__logo--footer" /></a>
+        <a href="index.html" class="brand brand--footer" aria-label="Coral Living Início"><img src="logo.webp" alt="Coral Living" class="brand__logo brand__logo--footer" /></a>
         <p class="footer__copyright">© 2026 Coral. Todos os direitos reservados.</p>
-        <nav class="footer__nav" aria-label="Navegação Rodapé">
-          <a href="a-coral.html">A Coral</a>
-          <a href="servicos.html">Serviços</a>
-          <a href="collection.html">Collection</a>
-          <a href="comunidade.html">Comunidade</a>
-          <a href="cascais-lisboa.html">Cascais &amp; Lisboa</a>
-          <a href="fundadoras.html">Fundadoras</a>
+        <nav class="footer__nav" aria-label="Footer Navigation">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="a-coral.html" data-i18n="nav.about">About Us</a>
+          <a href="servicos.html" data-i18n="nav.services">Our Services</a>
+          <a href="collection.html" data-i18n="nav.collection">Coral Collection</a>
+          <a href="comunidade.html" data-i18n="nav.business">Business Connections</a>
         </nav>
       </div>
     </div>
@@ -280,6 +458,46 @@
   </div>
 
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
+  <script>
+    (() => {
+      const radios = document.querySelectorAll('input[name="bcMode"]');
+      const seekLabel = document.getElementById('optSeekingLabel');
+      const offerLabel = document.getElementById('optOfferingLabel');
+      const seekCard = document.getElementById('bcFormSeekingCard');
+      const offerCard = document.getElementById('bcFormOfferingCard');
+
+      radios.forEach((r) => {
+        r.addEventListener('change', () => {
+          const isSeeking = r.value === 'seeking';
+          seekLabel.classList.toggle('is-selected', isSeeking);
+          offerLabel.classList.toggle('is-selected', !isSeeking);
+          seekCard.hidden = !isSeeking;
+          offerCard.hidden = isSeeking;
+        });
+      });
+
+      const seekForm = document.getElementById('bcFormSeeking');
+      const seekConfirm = document.getElementById('bcConfirmSeeking');
+      if (seekForm && seekConfirm) {
+        seekForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          seekConfirm.classList.add('is-visible');
+          seekForm.reset();
+        });
+      }
+
+      const offerForm = document.getElementById('bcFormOffering');
+      const offerConfirm = document.getElementById('bcConfirmOffering');
+      if (offerForm && offerConfirm) {
+        offerForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          offerConfirm.classList.add('is-visible');
+          offerForm.reset();
+        });
+      }
+    })();
+  </script>
 </body>
 </html>

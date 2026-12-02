@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -26,29 +26,35 @@
   <div class="scroll-progress" aria-hidden="true">
     <div class="scroll-progress__bar" id="scrollProgressBar"></div>
   </div>
-
-  <header class="site-header" id="siteHeader">
+  <header class="site-header site-header--centered" id="siteHeader">
     <div class="site-header__inner container">
-      <a href="index.html" class="brand" aria-label="Coral Living Início">
-        <img src="logo.png" alt="Coral Living" class="brand__logo" />
-      </a>
-
-      <nav class="site-nav" aria-label="Navegação Principal">
-        <a href="a-coral.html" class="site-nav__link">A Coral</a>
-        <a href="servicos.html" class="site-nav__link">Serviços</a>
-        <a href="collection.html" class="site-nav__link is-active">Collection</a>
-        <a href="comunidade.html" class="site-nav__link">Comunidade</a>
+      <nav class="site-header__left" aria-label="Primary Navigation Left">
+        <a href="a-coral.html" class="site-nav__link" data-i18n="nav.about">About Us</a>
+        <a href="servicos.html" class="site-nav__link" data-i18n="nav.services">Our Services</a>
       </nav>
 
+      <a href="index.html" class="brand" aria-label="Coral Living Home">
+        <img src="logo.webp" alt="Coral Living" class="brand__logo" />
+      </a>
+
       <div class="site-header__actions">
-        <a href="cascais-lisboa.html" class="header-meta-link">Cascais &amp; Lisboa</a>
-        <a href="fundadoras.html" class="header-meta-link">Fundadoras</a>
-        <button type="button" class="header-tour-btn" data-open-modal data-ritual="Coral Collection">
-          <span>Vamos conversar</span>
+        <nav class="site-nav--right" aria-label="Primary Navigation Right">
+          <a href="collection.html" class="site-nav__link is-active" data-i18n="nav.collection">Coral Collection</a>
+          <a href="comunidade.html" class="site-nav__link" data-i18n="nav.business">Business Connections</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn is-active" data-lang-btn="en">EN</button>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-switch__btn" data-lang-btn="pt">PT</button>
+        </div>
+
+        <button type="button" class="header-tour-btn" data-open-modal data-ritual="Conversa Inicial">
+          <span data-i18n="cta.getInTouch">Get in touch!</span>
           <span class="arrow-ne" aria-hidden="true">↗</span>
         </button>
 
-        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-expanded="false">
           <span></span>
           <span></span>
         </button>
@@ -57,17 +63,21 @@
   </header>
 
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
-    <nav class="mobile-drawer__nav" aria-label="Navegação Mobile">
-      <a href="a-coral.html" class="mobile-drawer__link">A Coral</a>
-      <a href="servicos.html" class="mobile-drawer__link">Serviços</a>
-      <a href="collection.html" class="mobile-drawer__link">Collection</a>
-      <a href="comunidade.html" class="mobile-drawer__link">Comunidade</a>
-      <a href="cascais-lisboa.html" class="mobile-drawer__link">Cascais &amp; Lisboa</a>
-      <a href="fundadoras.html" class="mobile-drawer__link">Fundadoras</a>
-      <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Coral Collection">
-        <span>Vamos conversar</span>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="index.html" class="mobile-drawer__link" data-i18n="nav.home">Home</a>
+      <a href="a-coral.html" class="mobile-drawer__link" data-i18n="nav.about">About Us</a>
+      <a href="servicos.html" class="mobile-drawer__link" data-i18n="nav.services">Our Services</a>
+      <a href="collection.html" class="mobile-drawer__link" data-i18n="nav.collection">Coral Collection</a>
+      <a href="comunidade.html" class="mobile-drawer__link" data-i18n="nav.business">Business Connections</a>
+      <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conversa Inicial">
+        <span data-i18n="cta.getInTouch">Get in touch!</span>
         <span class="pill-btn__icon">↗</span>
       </button>
+      <div class="lang-switch lang-switch--drawer" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-switch__btn is-active" data-lang-btn="en">EN</button>
+        <span class="lang-switch__sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-switch__btn" data-lang-btn="pt">PT</button>
+      </div>
     </nav>
   </div>
 
@@ -75,33 +85,33 @@
     <section class="subpage-hero">
       <div class="hero__media" data-parallax="-0.16">
         <img
-          src="public/images/Cascais_%20farol%20e%20%C3%A1guas%20turquesa-2.png"
+          src="public/images/Cascais_%20farol%20e%20%C3%A1guas%20turquesa-2.webp"
           alt="Farol de Santa Marta e Casa de Santa Maria junto às águas de Cascais"
           class="hero__img"
         />
         <div class="hero__scrim" aria-hidden="true"></div>
       </div>
 
-      <div class="subpage-hero__content container">
+            <div class="subpage-hero__content container">
         <div>
           <span class="eyebrow eyebrow--light">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            CORAL COLLECTION
+            <span data-i18n="collection.eyebrow">CORAL COLLECTION</span>
           </span>
-          <h1 class="subpage-hero__title">
-            Cada casa tem uma<br />
-            razão <em>para estar aqui.</em>
+          <h1 class="subpage-hero__title" data-i18n-html="collectionPage.heroTitle">
+            Coral <em>Collection.</em>
           </h1>
         </div>
 
         <div class="subpage-hero__aside">
-          <p class="hero__subtitle">
-            Uma coleção de casas e oportunidades escolhidas a dedo, que conhecemos
-            e estudamos em profundidade. A coleção evolui ao longo do ano, com
-            novas descobertas e oportunidades.
+          <p class="hero__subtitle" data-i18n="collection.desc">
+            A curated collection of homes and real estate opportunities we know
+            and study in depth. The architecture, the location, the story, or the
+            lifestyle they offer. Every choice has a purpose—and every home deserves
+            to find the right person.
           </p>
           <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Coral Collection">
-            <span>Pedir seleção privada</span>
+            <span data-i18n="collectionPage.privateBtn">Request private selection</span>
             <span class="pill-btn__circle" aria-hidden="true">→</span>
           </button>
         </div>
@@ -111,7 +121,7 @@
     <section class="section-pad">
       <div class="organic-flora organic-flora--subpage-top" data-parallax-box="0.06" aria-hidden="true">
         <img
-          src="public/images/img_fundo/Flor%20esbo%C3%A7ada%20amarelo-lima%20com%20ramo%20sinuoso-2%20(1).png"
+          src="public/images/img_fundo/Flor%20esbo%C3%A7ada%20amarelo-lima%20com%20ramo%20sinuoso-2%20(1).webp"
           alt=""
           loading="lazy"
         />
@@ -121,96 +131,134 @@
           <div class="about__eyebrow-col" data-reveal="fade-up">
             <span class="eyebrow">
               <span class="eyebrow__dot" aria-hidden="true"></span>
-              CRITÉRIO DE CURADORIA
+              <span data-i18n="collectionPage.criteriaEyebrow">CURATION CRITERIA</span>
             </span>
           </div>
           <div class="about__statement-col">
-            <h2 class="editorial-statement" data-reveal="lines">
-              A arquitetura, a localização, a história ou a forma de viver que
-              proporcionam. Cada escolha tem um motivo. E cada casa merece
-              encontrar a <em>pessoa certa.</em>
+            <h2 class="editorial-statement" data-reveal="lines" data-i18n-html="collectionPage.criteriaTitle">
+              Architecture, location, history, or the way of living they offer.
+              Every choice has a reason. And every home deserves to find the <em>right person.</em>
             </h2>
           </div>
         </div>
 
-        <div class="filter-bar" role="group" aria-label="Filtrar Collection">
-          <button type="button" class="filter-pill is-active" data-filter="all">Todas</button>
+        <div class="filter-bar" role="group" aria-label="Filter Collection">
+          <button type="button" class="filter-pill is-active" data-filter="all" data-i18n="collectionPage.filterAll">All</button>
           <button type="button" class="filter-pill" data-filter="cascais">Cascais</button>
           <button type="button" class="filter-pill" data-filter="lisboa">Lisboa</button>
-          <button type="button" class="filter-pill" data-filter="beira-mar">Beira-Mar</button>
-          <button type="button" class="filter-pill" data-filter="investimento">Investimento</button>
+          <button type="button" class="filter-pill" data-filter="investimento" data-i18n="collectionPage.filterInvest">Investment</button>
+          <button type="button" class="filter-pill" data-filter="off-market" data-i18n="collectionPage.filterOffMarket">Off Market</button>
         </div>
 
         <div class="collection-grid">
-          <article class="collection-card" data-category="cascais beira-mar" data-reveal="image">
-            <div class="image-frame image-frame--4x3">
-              <img src="public/images/Pal%C3%A1cio%20de%20Cascais%20%C3%A0%20beira-mar-1.png" alt="Residência senhorial à beira-mar em Cascais" loading="lazy" />
-            </div>
-            <div class="collection-card__meta">
-              <span>CASCAIS · BAÍA</span>
-              <span>CURADORIA PRIVADA</span>
-            </div>
-            <h3 class="collection-card__title">Casa da Enseada</h3>
-            <p class="body-muted">
-              Arquitetura de pedra natural debruçada sobre a água, com terraços
-              abrigados do vento e acesso pedonal ao centro histórico de Cascais.
+          <article class="collection-card" data-category="cascais" data-reveal="image">
+            <a href="property.html?id=casa-da-enseada" class="collection-card__link">
+              <div class="image-frame image-frame--4x3">
+                <img src="public/images/Pal%C3%A1cio%20de%20Cascais%20%C3%A0%20beira-mar-1.webp" alt="Residência senhorial à beira-mar em Cascais" loading="lazy" />
+              </div>
+              <div class="collection-card__meta">
+                <span>CASCAIS · BAY</span>
+                <span data-i18n="collectionPage.tagCurated">OPEN LISTING</span>
+              </div>
+              <h3 class="collection-card__title">Casa da Enseada</h3>
+            </a>
+            <p class="body-muted" data-i18n="collectionPage.p1.desc">
+              Natural stone architecture overlooking the water, with wind-sheltered terraces and walking access to Cascais historic centre.
             </p>
-            <button type="button" class="text-action-link" data-open-modal data-ritual="Coral Collection">
-              Solicitar dossiê <span>→</span>
-            </button>
+            <a href="property.html?id=casa-da-enseada" class="text-action-link">
+              <span data-i18n="collectionPage.viewProperty">View property</span> <span>→</span>
+            </a>
           </article>
 
           <article class="collection-card" data-category="cascais investimento" data-reveal="image" data-delay="100">
-            <div class="image-frame image-frame--4x3">
-              <img src="public/images/01_Museu.jpg" alt="Palacete cercado por jardim maduro em Cascais" loading="lazy" />
-            </div>
-            <div class="collection-card__meta">
-              <span>PARQUE MARECHAL CARMONA</span>
-              <span>HISTÓRIA &amp; JARDIM</span>
-            </div>
-            <h3 class="collection-card__title">Quinta dos Cedros</h3>
-            <p class="body-muted">
-              Moradia de traça clássica rodeada por arvoredo centenário, onde a
-              privacidade convive com a proximidade a escolas internacionais.
+            <a href="property.html?id=quinta-dos-cedros" class="collection-card__link">
+              <div class="image-frame image-frame--4x3">
+                <img src="public/images/01_Museu.webp" alt="Palacete cercado por jardim maduro em Cascais" loading="lazy" />
+              </div>
+              <div class="collection-card__meta">
+                <span>PARQUE MARECHAL CARMONA</span>
+                <span data-i18n="collectionPage.tagHeritage">HERITAGE &amp; GARDEN</span>
+              </div>
+              <h3 class="collection-card__title">Quinta dos Cedros</h3>
+            </a>
+            <p class="body-muted" data-i18n="collectionPage.p2.desc">
+              Classic manor house surrounded by century-old trees, where complete privacy meets proximity to international schools.
             </p>
-            <button type="button" class="text-action-link" data-open-modal data-ritual="Coral Collection">
-              Solicitar dossiê <span>→</span>
-            </button>
+            <a href="property.html?id=quinta-dos-cedros" class="text-action-link">
+              <span data-i18n="collectionPage.viewProperty">View property</span> <span>→</span>
+            </a>
           </article>
 
           <article class="collection-card" data-category="lisboa investimento" data-reveal="image">
+            <a href="property.html?id=apartamento-janelas-altas" class="collection-card__link">
+              <div class="image-frame image-frame--4x3">
+                <img src="public/images/03_Praca_1920x1080.webp" alt="Edifício pombalino e azulejaria tradicional" loading="lazy" />
+              </div>
+              <div class="collection-card__meta">
+                <span>LISBOA · LAPA &amp; CHIADO</span>
+                <span data-i18n="collectionPage.tagRehab">RENOVATED</span>
+              </div>
+              <h3 class="collection-card__title">Apartamento das Janelas Altas</h3>
+            </a>
+            <p class="body-muted" data-i18n="collectionPage.p3.desc">
+              Noble-floor residence with generous ceilings, original stonework, and east-to-west natural light overlooking a quiet square.
+            </p>
+            <a href="property.html?id=apartamento-janelas-altas" class="text-action-link">
+              <span data-i18n="collectionPage.viewProperty">View property</span> <span>→</span>
+            </a>
+          </article>
+
+          <article class="collection-card" data-category="cascais investimento" data-reveal="image" data-delay="100">
+            <a href="property.html?id=varanda-atlantico" class="collection-card__link">
+              <div class="image-frame image-frame--4x3">
+                <img src="public/images/06_Praia.webp" alt="Enseada tranquila e vista atlântica" loading="lazy" />
+              </div>
+              <div class="collection-card__meta">
+                <span>ESTORIL &amp; MONTE ESTORIL</span>
+                <span data-i18n="collectionPage.tagSea">SEA VIEW</span>
+              </div>
+              <h3 class="collection-card__title">Varanda sobre o Atlântico</h3>
+            </a>
+            <p class="body-muted" data-i18n="collectionPage.p4.desc">
+              Contemporary residence minutes from the beach, designed for those who value light, quiet, and year-round outdoor living.
+            </p>
+            <a href="property.html?id=varanda-atlantico" class="text-action-link">
+              <span data-i18n="collectionPage.viewProperty">View property</span> <span>→</span>
+            </a>
+          </article>
+
+          <!-- Off-Market Opportunities -->
+          <article class="collection-card" data-category="cascais off-market" data-reveal="image">
             <div class="image-frame image-frame--4x3">
-              <img src="public/images/03_Praca_1920x1080.jpg" alt="Edifício pombalino e azulejaria tradicional" loading="lazy" />
+              <img src="public/images/02_Vista_Aerea.webp" alt="Propriedade privada em Cascais" loading="lazy" />
             </div>
             <div class="collection-card__meta">
-              <span>LISBOA · LAPA &amp; CHIADO</span>
-              <span>REABILITAÇÃO</span>
+              <span>CASCAIS · QUINTA DA MARINHA</span>
+              <span>OFF MARKET</span>
             </div>
-            <h3 class="collection-card__title">Apartamento das Janelas Altas</h3>
-            <p class="body-muted">
-              Piso nobre com pé-direito generoso, cantarias originais e luz de
-              nascente a poente sobre praça tranquila.
+            <h3 class="collection-card__title" data-i18n="collectionPage.off1.title">Private Estate · Cascais</h3>
+            <p class="body-muted" data-i18n="collectionPage.off1.desc">
+              Discreet architectural villa on a secluded plot near golf and coastline. Full details shared exclusively upon request.
             </p>
             <button type="button" class="text-action-link" data-open-modal data-ritual="Coral Collection">
-              Solicitar dossiê <span>→</span>
+              <span data-i18n="collectionPage.requestDossier">Request Dossier</span> <span>→</span>
             </button>
           </article>
 
-          <article class="collection-card" data-category="cascais beira-mar investimento" data-reveal="image" data-delay="100">
+          <article class="collection-card" data-category="lisboa off-market investimento" data-reveal="image" data-delay="100">
             <div class="image-frame image-frame--4x3">
-              <img src="public/images/06_Praia.jpg" alt="Enseada tranquila e vista atlântica" loading="lazy" />
+              <img src="public/images/02_Rua_Comercial_1920x1080.webp" alt="Edifício privado em Lisboa" loading="lazy" />
             </div>
             <div class="collection-card__meta">
-              <span>ESTORIL &amp; MONTE ESTORIL</span>
-              <span>VISTA MAR</span>
+              <span>LISBOA · PRÍNCIPE REAL</span>
+              <span>OFF MARKET</span>
             </div>
-            <h3 class="collection-card__title">Varanda sobre o Atlântico</h3>
-            <p class="body-muted">
-              Apartamento de linha contemporânea a poucos minutos da praia, pensado
-              para quem valoriza luz, silêncio e vida ao ar livre todo o ano.
+            <h3 class="collection-card__title" data-i18n="collectionPage.off2.title">Private Townhouse · Lisboa</h3>
+            <p class="body-muted" data-i18n="collectionPage.off2.desc">
+              Rare private townhouse with walled garden and strong long-term investment profile. Dossier available upon qualification.
             </p>
             <button type="button" class="text-action-link" data-open-modal data-ritual="Coral Collection">
-              Solicitar dossiê <span>→</span>
+              <span data-i18n="collectionPage.requestDossier">Request Dossier</span> <span>→</span>
             </button>
           </article>
         </div>
@@ -221,7 +269,7 @@
   <footer class="site-footer" id="footer">
     <div class="organic-flora organic-flora--footer-seam" data-parallax-box="-0.06" aria-hidden="true">
       <img
-        src="public/images/img_fundo/Contorno%20floral%20verde-lim%C3%A3o-3.png"
+        src="public/images/img_fundo/Contorno%20floral%20verde-lim%C3%A3o-3.webp"
         alt=""
         loading="lazy"
       />
@@ -230,7 +278,6 @@
       <div class="footer__top">
         <div class="footer__cta-col" data-reveal="fade-up">
           <span class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>CONTACTO</span>
-          <h2 class="footer__heading">O que gostaria de<br />construir em <em>Portugal?</em></h2>
           <p class="footer__lead">Conte-nos o que procura, o que imagina e o que precisa de esclarecer. O primeiro passo é conhecermo-nos.</p>
           <div class="footer__cta-actions">
             <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Coral Collection">
@@ -247,15 +294,14 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <a href="index.html" class="brand brand--footer" aria-label="Coral Living Início"><img src="logo.png" alt="Coral Living" class="brand__logo brand__logo--footer" /></a>
+        <a href="index.html" class="brand brand--footer" aria-label="Coral Living Início"><img src="logo.webp" alt="Coral Living" class="brand__logo brand__logo--footer" /></a>
         <p class="footer__copyright">© 2026 Coral. Todos os direitos reservados.</p>
-        <nav class="footer__nav" aria-label="Navegação Rodapé">
-          <a href="a-coral.html">A Coral</a>
-          <a href="servicos.html">Serviços</a>
-          <a href="collection.html">Collection</a>
-          <a href="comunidade.html">Comunidade</a>
-          <a href="cascais-lisboa.html">Cascais &amp; Lisboa</a>
-          <a href="fundadoras.html">Fundadoras</a>
+        <nav class="footer__nav" aria-label="Footer Navigation">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="a-coral.html" data-i18n="nav.about">About Us</a>
+          <a href="servicos.html" data-i18n="nav.services">Our Services</a>
+          <a href="collection.html" data-i18n="nav.collection">Coral Collection</a>
+          <a href="comunidade.html" data-i18n="nav.business">Business Connections</a>
         </nav>
       </div>
     </div>
@@ -288,6 +334,7 @@
   </div>
 
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>

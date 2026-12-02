@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="pt-PT">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Sobre as Fundadoras | Coral Living Portugal</title>
+  <title data-i18n="founders.metaTitle">The Founders | Coral Living</title>
   <meta
     name="description"
     content="Duas mulheres. Uma visão partilhada. Conheça Anne e Constança e a visão que dá origem à Coral."
@@ -26,29 +26,35 @@
   <div class="scroll-progress" aria-hidden="true">
     <div class="scroll-progress__bar" id="scrollProgressBar"></div>
   </div>
-
-  <header class="site-header" id="siteHeader">
+  <header class="site-header site-header--centered" id="siteHeader">
     <div class="site-header__inner container">
-      <a href="index.html" class="brand" aria-label="Coral Living Início">
-        <img src="logo.png" alt="Coral Living" class="brand__logo" />
-      </a>
-
-      <nav class="site-nav" aria-label="Navegação Principal">
-        <a href="a-coral.html" class="site-nav__link">A Coral</a>
-        <a href="servicos.html" class="site-nav__link">Serviços</a>
-        <a href="collection.html" class="site-nav__link">Collection</a>
-        <a href="comunidade.html" class="site-nav__link">Comunidade</a>
+      <nav class="site-header__left" aria-label="Primary Navigation Left">
+        <a href="a-coral.html" class="site-nav__link is-active" data-i18n="nav.about">About Us</a>
+        <a href="servicos.html" class="site-nav__link" data-i18n="nav.services">Our Services</a>
       </nav>
 
+      <a href="index.html" class="brand" aria-label="Coral Living Home">
+        <img src="logo.webp" alt="Coral Living" class="brand__logo" />
+      </a>
+
       <div class="site-header__actions">
-        <a href="cascais-lisboa.html" class="header-meta-link">Cascais &amp; Lisboa</a>
-        <a href="fundadoras.html" class="header-meta-link is-active">Fundadoras</a>
-        <button type="button" class="header-tour-btn" data-open-modal data-ritual="Conhecer Anne e Constança">
-          <span>Vamos conversar</span>
+        <nav class="site-nav--right" aria-label="Primary Navigation Right">
+          <a href="collection.html" class="site-nav__link" data-i18n="nav.collection">Coral Collection</a>
+          <a href="comunidade.html" class="site-nav__link" data-i18n="nav.business">Business Connections</a>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-switch__btn is-active" data-lang-btn="en">EN</button>
+          <span class="lang-switch__sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-switch__btn" data-lang-btn="pt">PT</button>
+        </div>
+
+        <button type="button" class="header-tour-btn" data-open-modal data-ritual="Conversa Inicial">
+          <span data-i18n="cta.getInTouch">Get in touch!</span>
           <span class="arrow-ne" aria-hidden="true">↗</span>
         </button>
 
-        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Open menu" aria-expanded="false">
           <span></span>
           <span></span>
         </button>
@@ -57,17 +63,21 @@
   </header>
 
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
-    <nav class="mobile-drawer__nav" aria-label="Navegação Mobile">
-      <a href="a-coral.html" class="mobile-drawer__link">A Coral</a>
-      <a href="servicos.html" class="mobile-drawer__link">Serviços</a>
-      <a href="collection.html" class="mobile-drawer__link">Collection</a>
-      <a href="comunidade.html" class="mobile-drawer__link">Comunidade</a>
-      <a href="cascais-lisboa.html" class="mobile-drawer__link">Cascais &amp; Lisboa</a>
-      <a href="fundadoras.html" class="mobile-drawer__link">Fundadoras</a>
-      <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conhecer Anne e Constança">
-        <span>Vamos conversar</span>
+    <nav class="mobile-drawer__nav" aria-label="Mobile Navigation">
+      <a href="index.html" class="mobile-drawer__link" data-i18n="nav.home">Home</a>
+      <a href="a-coral.html" class="mobile-drawer__link" data-i18n="nav.about">About Us</a>
+      <a href="servicos.html" class="mobile-drawer__link" data-i18n="nav.services">Our Services</a>
+      <a href="collection.html" class="mobile-drawer__link" data-i18n="nav.collection">Coral Collection</a>
+      <a href="comunidade.html" class="mobile-drawer__link" data-i18n="nav.business">Business Connections</a>
+      <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conversa Inicial">
+        <span data-i18n="cta.getInTouch">Get in touch!</span>
         <span class="pill-btn__icon">↗</span>
       </button>
+      <div class="lang-switch lang-switch--drawer" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-switch__btn is-active" data-lang-btn="en">EN</button>
+        <span class="lang-switch__sep" aria-hidden="true">/</span>
+        <button type="button" class="lang-switch__btn" data-lang-btn="pt">PT</button>
+      </div>
     </nav>
   </div>
 
@@ -75,7 +85,7 @@
     <section class="subpage-hero">
       <div class="hero__media" data-parallax="-0.16">
         <img
-          src="public/images/Pal%C3%A1cio%20de%20Cascais%20%C3%A0%20beira-mar-1.png"
+          src="public/images/Pal%C3%A1cio%20de%20Cascais%20%C3%A0%20beira-mar-1.webp"
           alt="Cascais à beira-mar, território de origem da Coral"
           class="hero__img"
         />
@@ -86,22 +96,20 @@
         <div>
           <span class="eyebrow eyebrow--light">
             <span class="eyebrow__dot" aria-hidden="true"></span>
-            SOBRE AS FUNDADORAS
+            <span data-i18n="founders.eyebrow">THE FOUNDERS</span>
           </span>
-          <h1 class="subpage-hero__title">
-            Duas mulheres.<br />
-            Uma <em>visão partilhada.</em>
+          <h1 class="subpage-hero__title" data-i18n-html="founders.heading">
+            Two women.<br />
+            <em>One shared vision.</em>
           </h1>
         </div>
 
         <div class="subpage-hero__aside">
-          <p class="hero__subtitle">
-            Conheça Anne e Constança e a visão que dá origem à Coral: acompanhar
-            cada pessoa com proximidade, conhecer o território em profundidade e
-            criar ligações com significado.
+          <p class="hero__subtitle" data-i18n="founders.lead">
+            Meet Anne and Constança and the vision behind Coral: guiding every client with closeness, deep local knowledge, and meaningful connections.
           </p>
           <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conhecer Anne e Constança">
-            <span>Agendar conversa</span>
+            <span data-i18n="cta.getInTouch">Get in touch!</span>
             <span class="pill-btn__circle" aria-hidden="true">→</span>
           </button>
         </div>
@@ -111,7 +119,7 @@
     <section class="section-pad">
       <div class="organic-flora organic-flora--subpage-top" data-parallax-box="0.06" aria-hidden="true">
         <img
-          src="public/images/img_fundo/Flor%20elegante%20em%20linhas%20verde-lim%C3%A3o-4.png"
+          src="public/images/img_fundo/Flor%20elegante%20em%20linhas%20verde-lim%C3%A3o-4.webp"
           alt=""
           loading="lazy"
         />
@@ -119,22 +127,24 @@
       <div class="container">
         <div class="founders-split">
           <article class="founder-card" data-reveal="fade-up">
-            <span class="founder-card__role">COFUNDADORA · CORAL LIVING</span>
+            <div class="founder-card__photo">
+              <img src="public/images/anne.webp" alt="Anne — Co-founder of Coral Living" loading="lazy" />
+            </div>
+            <span class="founder-card__role" data-i18n="founders.role">CO-FOUNDER · CORAL LIVING</span>
             <h2 class="founder-card__name">Anne</h2>
-            <p class="body-muted">
-              Com olhar atento à forma como cada pessoa habita um espaço e vive a
-              sua mudança, Anne traz proximidade, escuta cultural e uma leitura
-              sensível das prioridades de quem chega a Portugal.
+            <p class="body-muted" data-i18n="founders.anneBio">
+              With a keen eye for how each person inhabits a space and experiences a transition, Anne brings closeness, cultural fluency, and a thoughtful understanding of every client's priorities.
             </p>
           </article>
 
           <article class="founder-card" data-reveal="fade-up" data-delay="120">
-            <span class="founder-card__role">COFUNDADORA · CORAL LIVING</span>
+            <div class="founder-card__photo">
+              <img src="public/images/constanca.webp" alt="Constança — Co-founder of Coral Living" loading="lazy" />
+            </div>
+            <span class="founder-card__role" data-i18n="founders.role">CO-FOUNDER · CORAL LIVING</span>
             <h2 class="founder-card__name">Constança</h2>
-            <p class="body-muted">
-              Com conhecimento profundo do território de Cascais e Lisboa,
-              Constança une critério imobiliário, rigor nos processos e uma rede
-              sólida de relações locais construída ao longo dos anos.
+            <p class="body-muted" data-i18n="founders.constancaBio">
+              With deep knowledge of Cascais and Lisbon, Constança combines real estate judgement, process rigour, and a trusted network of local and international relationships built over years.
             </p>
           </article>
         </div>
@@ -200,7 +210,7 @@
   <footer class="site-footer" id="footer">
     <div class="organic-flora organic-flora--footer-seam" data-parallax-box="-0.06" aria-hidden="true">
       <img
-        src="public/images/img_fundo/Contorno%20floral%20verde-lim%C3%A3o-3.png"
+        src="public/images/img_fundo/Contorno%20floral%20verde-lim%C3%A3o-3.webp"
         alt=""
         loading="lazy"
       />
@@ -209,7 +219,6 @@
       <div class="footer__top">
         <div class="footer__cta-col" data-reveal="fade-up">
           <span class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>CONTACTO</span>
-          <h2 class="footer__heading">O que gostaria de<br />construir em <em>Portugal?</em></h2>
           <p class="footer__lead">Conte-nos o que procura, o que imagina e o que precisa de esclarecer. O primeiro passo é conhecermo-nos.</p>
           <div class="footer__cta-actions">
             <button type="button" class="pill-btn pill-btn--light" data-open-modal data-ritual="Conhecer Anne e Constança">
@@ -226,15 +235,14 @@
         </div>
       </div>
       <div class="footer__bottom">
-        <a href="index.html" class="brand brand--footer" aria-label="Coral Living Início"><img src="logo.png" alt="Coral Living" class="brand__logo brand__logo--footer" /></a>
+        <a href="index.html" class="brand brand--footer" aria-label="Coral Living Início"><img src="logo.webp" alt="Coral Living" class="brand__logo brand__logo--footer" /></a>
         <p class="footer__copyright">© 2026 Coral. Todos os direitos reservados.</p>
-        <nav class="footer__nav" aria-label="Navegação Rodapé">
-          <a href="a-coral.html">A Coral</a>
-          <a href="servicos.html">Serviços</a>
-          <a href="collection.html">Collection</a>
-          <a href="comunidade.html">Comunidade</a>
-          <a href="cascais-lisboa.html">Cascais &amp; Lisboa</a>
-          <a href="fundadoras.html">Fundadoras</a>
+        <nav class="footer__nav" aria-label="Footer Navigation">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="a-coral.html" data-i18n="nav.about">About Us</a>
+          <a href="servicos.html" data-i18n="nav.services">Our Services</a>
+          <a href="collection.html" data-i18n="nav.collection">Coral Collection</a>
+          <a href="comunidade.html" data-i18n="nav.business">Business Connections</a>
         </nav>
       </div>
     </div>
@@ -266,6 +274,7 @@
   </div>
 
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="i18n.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
