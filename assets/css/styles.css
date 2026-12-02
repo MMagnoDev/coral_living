@@ -1564,30 +1564,6 @@ a {
   max-width: 48rem;
 }
 
-.founder-card__photo {
-  margin-bottom: 1.5rem;
-  border-radius: 12px;
-  overflow: hidden;
-  aspect-ratio: 3 / 4;
-  background-color: var(--bg-cream-soft);
-}
-
-.founder-card__photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  transition: transform 0.8s var(--ease-editorial);
-}
-
-.founder-card:hover .founder-card__photo img {
-  transform: scale(1.03);
-}
-
-.about-founders-preview {
-  margin-top: clamp(3rem, 5.5vw, 4.5rem);
-}
-
 @media (max-width: 720px) {
   .bc-switcher__options,
   .bc-form-grid {
@@ -1971,30 +1947,6 @@ a {
   line-height: 1.55;
   color: var(--ink-muted);
   max-width: 48rem;
-}
-
-.founder-card__photo {
-  margin-bottom: 1.5rem;
-  border-radius: 12px;
-  overflow: hidden;
-  aspect-ratio: 3 / 4;
-  background-color: var(--bg-cream-soft);
-}
-
-.founder-card__photo img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: top center;
-  transition: transform 0.8s var(--ease-editorial);
-}
-
-.founder-card:hover .founder-card__photo img {
-  transform: scale(1.03);
-}
-
-.about-founders-preview {
-  margin-top: clamp(3rem, 5.5vw, 4.5rem);
 }
 
 @media (max-width: 720px) {

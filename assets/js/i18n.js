@@ -383,31 +383,10 @@
         'We share a carefully vetted network of partners, professionals, and local contacts to streamline processes, unlock international business opportunities, and help you find your place.',
 
       'founders.eyebrow': 'THE FOUNDERS',
-      'founders.metaTitle': 'The Founders | Coral Living',
-      'founders.heading': 'Two women.<br /><em>One shared vision.</em>',
+      'founders.heading': 'Two women.<br />One shared vision.',
       'founders.lead':
         'Meet Anne and Constança and the vision behind Coral: guiding every client with closeness, deep local knowledge, and meaningful connections.',
       'founders.cta': 'Discover our story',
-      'founders.role': 'CO-FOUNDER · CORAL LIVING',
-      'founders.anneBio':
-        "With a keen eye for how each person inhabits a space and experiences a transition, Anne brings closeness, cultural fluency, and a thoughtful understanding of every client's priorities.",
-      'founders.constancaBio':
-        'With deep knowledge of Cascais and Lisbon, Constança combines real estate judgement, process rigour, and a trusted network of local and international relationships built over years.',
-
-      'aboutPage.metaTitle': 'About Us | Coral Living',
-      'aboutPage.heroTitle': 'First, we <em>get to know</em><br />who is arriving.',
-      'aboutPage.heroSubtitle':
-        'Before looking for a home or planning a move, we want to understand your way of living, your priorities, and what you wish to build.',
-      'aboutPage.philEyebrow': 'OUR PHILOSOPHY',
-      'aboutPage.p1.title': 'Listening before searching',
-      'aboutPage.p1.desc':
-        'Every transition has its own rhythm. We understand routines, architectural preferences, schools, and business goals before selecting any address or partner.',
-      'aboutPage.p2.title': 'Reading the territory',
-      'aboutPage.p2.desc':
-        'We study Cascais, Lisbon, and international markets closely—evaluating natural light, surroundings, neighbourhood dynamics, and lasting value.',
-      'aboutPage.p3.title': 'Real integration',
-      'aboutPage.p3.desc':
-        'Our work continues well beyond choosing a property, connecting clients with legal partners, local services, and everyday life in Portugal.',
 
       'aboutClosing.eyebrow': 'ABOUT US',
       'aboutClosing.heading':
@@ -828,31 +807,10 @@
         'Partilhamos uma rede cuidadosamente selecionada de parceiros, profissionais e contactos locais para facilitar processos, criar oportunidades de negócio internacionais e ajudá-lo a encontrar o seu lugar.',
 
       'founders.eyebrow': 'SOBRE AS FUNDADORAS',
-      'founders.metaTitle': 'As Fundadoras | Coral Living',
-      'founders.heading': 'Duas mulheres.<br /><em>Uma visão partilhada.</em>',
+      'founders.heading': 'Duas mulheres.<br />Uma visão partilhada.',
       'founders.lead':
         'Conheça a Anne e a Constança e a visão que dá origem à Coral: acompanhar cada pessoa com proximidade, conhecer o território em profundidade e criar ligações com significado.',
       'founders.cta': 'Conhecer a nossa história',
-      'founders.role': 'COFUNDADORA · CORAL LIVING',
-      'founders.anneBio':
-        'Com olhar atento à forma como cada pessoa habita um espaço e vive a sua mudança, a Anne traz proximidade, escuta cultural e uma leitura sensível das prioridades de quem chega.',
-      'founders.constancaBio':
-        'Com conhecimento profundo de Cascais e Lisboa, a Constança une critério imobiliário, rigor nos processos e uma rede sólida de relações locais e internacionais construída ao longo dos anos.',
-
-      'aboutPage.metaTitle': 'Sobre Nós | Coral Living',
-      'aboutPage.heroTitle': 'Primeiro, <em>conhecemos</em><br />quem chega.',
-      'aboutPage.heroSubtitle':
-        'Antes de procurar uma casa ou planear uma mudança, queremos conhecer a sua forma de viver, as suas prioridades e o que deseja construir.',
-      'aboutPage.philEyebrow': 'A NOSSA FILOSOFIA',
-      'aboutPage.p1.title': 'Escuta antes da procura',
-      'aboutPage.p1.desc':
-        'Cada mudança tem um ritmo próprio. Compreendemos rotinas, preferências arquitetónicas, escolas e objetivos de negócio antes de selecionar qualquer endereço ou parceiro.',
-      'aboutPage.p2.title': 'Leitura do território',
-      'aboutPage.p2.desc':
-        'Estudamos de perto Cascais, Lisboa e os mercados internacionais — avaliando luz natural, envolvência, dinâmica de bairro e valor duradouro.',
-      'aboutPage.p3.title': 'Integração real',
-      'aboutPage.p3.desc':
-        'O nosso trabalho continua muito além da escolha da casa, ligando quem chega a parceiros jurídicos, serviços locais e à vida quotidiana em Portugal.',
 
       'aboutClosing.eyebrow': 'SOBRE NÓS',
       'aboutClosing.heading':

@@ -20,7 +20,7 @@
     rel="stylesheet"
   />
   <link rel="stylesheet" href="https://unpkg.com/lenis@1.1.18/dist/lenis.css" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
   <style>
     .property-specs {
       display: grid;
@@ -80,7 +80,7 @@
       </nav>
 
       <a href="index.html" class="brand" aria-label="Coral Living Home">
-        <img src="logo.webp" alt="Coral Living" class="brand__logo" />
+        <img src="assets/images/brand/logo.webp" alt="Coral Living" class="brand__logo" />
       </a>
 
       <div class="site-header__actions">
@@ -132,7 +132,7 @@
       <div class="hero__media" data-parallax="-0.16">
         <img
           id="propHeroImg"
-          src="public/images/Pal%C3%A1cio%20de%20Cascais%20%C3%A0%20beira-mar-1.webp"
+          src="assets/images/places/cascais-palacio.webp"
           alt="Casa da Enseada"
           class="hero__img"
         />
@@ -209,10 +209,10 @@
 
         <div class="property-gallery">
           <div class="image-frame image-frame--4x3">
-            <img id="propGallery1" src="public/images/02_Rua_Comercial_1920x1080.webp" alt="Property surrounding architecture" loading="lazy" />
+            <img id="propGallery1" src="assets/images/places/rua-comercial.webp" alt="Property surrounding architecture" loading="lazy" />
           </div>
           <div class="image-frame image-frame--4x3">
-            <img id="propGallery2" src="public/images/05_Praca.webp" alt="Neighborhood light and setting" loading="lazy" />
+            <img id="propGallery2" src="assets/images/places/praca-central.webp" alt="Neighborhood light and setting" loading="lazy" />
           </div>
         </div>
       </div>
@@ -222,7 +222,7 @@
   <footer class="site-footer" id="footer">
     <div class="organic-flora organic-flora--footer-seam" data-parallax-box="-0.06" aria-hidden="true">
       <img
-        src="public/images/img_fundo/Flor%20esbo%C3%A7ada%20amarelo-lima%20com%20ramo%20sinuoso-2%20(1).webp"
+        src="assets/images/flora/esbocada-ramo.webp"
         alt=""
         loading="lazy"
       />
@@ -277,7 +277,7 @@
 
       <div class="footer__bottom">
         <a href="index.html" class="brand brand--footer" aria-label="Coral Living Home">
-          <img src="logo.webp" alt="Coral Living" class="brand__logo brand__logo--footer" />
+          <img src="assets/images/brand/logo.webp" alt="Coral Living" class="brand__logo brand__logo--footer" />
         </a>
         <p class="footer__copyright">© 2026 Coral. All rights reserved.</p>
         <nav class="footer__nav" aria-label="Footer Navigation">
@@ -326,15 +326,15 @@
   </div>
 
   <script src="https://unpkg.com/lenis@1.1.18/dist/lenis.min.js"></script>
-  <script src="i18n.js"></script>
-  <script src="script.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/script.js"></script>
   <script>
     (() => {
       const PROPERTIES = {
         'casa-da-enseada': {
-          hero: 'public/images/Pal%C3%A1cio%20de%20Cascais%20%C3%A0%20beira-mar-1.webp',
-          g1: 'public/images/02_Rua_Comercial_1920x1080.webp',
-          g2: 'public/images/05_Praca.webp',
+          hero: 'assets/images/places/cascais-palacio.webp',
+          g1: 'assets/images/places/rua-comercial.webp',
+          g2: 'assets/images/places/praca-central.webp',
           title: 'Casa da Enseada',
           en: {
             loc: 'CASCAIS · BAY',
@@ -358,9 +358,9 @@
           }
         },
         'quinta-dos-cedros': {
-          hero: 'public/images/01_Museu.webp',
-          g1: 'public/images/03_Rua.webp',
-          g2: 'public/images/05_Praca.webp',
+          hero: 'assets/images/places/museu.webp',
+          g1: 'assets/images/places/rua-arborizada.webp',
+          g2: 'assets/images/places/praca-central.webp',
           title: 'Quinta dos Cedros',
           en: {
             loc: 'PARQUE MARECHAL CARMONA',
@@ -384,9 +384,9 @@
           }
         },
         'apartamento-janelas-altas': {
-          hero: 'public/images/03_Praca_1920x1080.webp',
-          g1: 'public/images/02_Rua_Comercial_1920x1080.webp',
-          g2: 'public/images/01_Museu.webp',
+          hero: 'assets/images/places/praca-historica.webp',
+          g1: 'assets/images/places/rua-comercial.webp',
+          g2: 'assets/images/places/museu.webp',
           title: 'Apartamento das Janelas Altas',
           en: {
             loc: 'LISBOA · LAPA & CHIADO',
@@ -410,9 +410,9 @@
           }
         },
         'varanda-atlantico': {
-          hero: 'public/images/06_Praia.webp',
-          g1: 'public/images/04_Boca_do_Inferno.webp',
-          g2: 'public/images/02_Vista_Aerea.webp',
+          hero: 'assets/images/places/praia.webp',
+          g1: 'assets/images/places/boca-do-inferno.webp',
+          g2: 'assets/images/places/vista-aerea.webp',
           title: 'Varanda sobre o Atlântico',
           en: {
             loc: 'ESTORIL & MONTE ESTORIL',
