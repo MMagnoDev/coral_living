@@ -391,21 +391,78 @@
     }
   });
 
+  const FORM_ENDPOINT = 'https://formsubmit.co/ajax/geral@coralliving.pt';
+
+  async function submitCoralForm(payload) {
+    const response = await fetch(FORM_ENDPOINT, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+      },
+      body: JSON.stringify({
+        ...payload,
+        _template: 'table',
+        _captcha: 'false',
+      }),
+    });
+
+    const data = await response.json().catch(() => ({}));
+    if (!response.ok || data.success === 'false' || data.success === false) {
+      throw new Error(data.message || 'Submission failed');
+    }
+    return data;
+  }
+
+  window.coralSubmitForm = submitCoralForm;
+
   if (sanctuaryForm) {
-    sanctuaryForm.addEventListener('submit', (e) => {
+    sanctuaryForm.addEventListener('submit', async (e) => {
       e.preventDefault();
       const lang = window.CORAL_LANG || 'en';
       const guestName =
         document.getElementById('guestName')?.value?.trim() ||
         (lang === 'pt' ? 'Visitante' : 'Guest');
-      const ritual = guestRitualSelect?.value || (lang === 'pt' ? 'Conversa Inicial' : 'Initial Conversation');
+      const guestEmail =
+        document.getElementById('guestEmail')?.value?.trim() || '';
+      const ritual =
+        guestRitualSelect?.value ||
+        (lang === 'pt' ? 'Conversa Inicial' : 'Initial Conversation');
+      const submitBtn = sanctuaryForm.querySelector('button[type="submit"]');
+
+      if (submitBtn) submitBtn.disabled = true;
       if (formStatus) {
         formStatus.textContent =
-          lang === 'pt'
-            ? `Obrigado, ${guestName}. Recebemos o seu pedido sobre ${ritual}. Entraremos em contacto consigo muito em breve.`
-            : `Thank you, ${guestName}. We have received your inquiry regarding ${ritual}. We will get in touch with you very soon.`;
+          lang === 'pt' ? 'A enviar mensagem...' : 'Sending message...';
       }
-      sanctuaryForm.reset();
+
+      try {
+        await submitCoralForm({
+          Nome: guestName,
+          Email: guestEmail,
+          Assunto: ritual,
+          Idioma: lang === 'pt' ? 'Português' : 'English',
+          _replyto: guestEmail,
+          _subject: `Coral Living — Novo contacto: ${guestName} (${ritual})`,
+        });
+
+        if (formStatus) {
+          formStatus.textContent =
+            lang === 'pt'
+              ? `Obrigado, ${guestName}. Recebemos o seu pedido sobre ${ritual}. Entraremos em contacto consigo muito em breve.`
+              : `Thank you, ${guestName}. We have received your inquiry regarding ${ritual}. We will get in touch with you very soon.`;
+        }
+        sanctuaryForm.reset();
+      } catch (err) {
+        if (formStatus) {
+          formStatus.textContent =
+            lang === 'pt'
+              ? 'Não foi possível enviar o formulário neste momento. Por favor, tente novamente ou escreva para geral@coralliving.pt.'
+              : 'We could not send your message right now. Please try again or email geral@coralliving.pt.';
+        }
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
     });
   }
 

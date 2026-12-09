@@ -390,7 +390,7 @@
       'founders.cta': 'Discover our story',
       'founders.role': 'CO-FOUNDER · CORAL LIVING',
       'founders.anneBio':
-        "With a keen eye for how each person inhabits a space and experiences a transition, Anne brings closeness, cultural fluency, and a thoughtful understanding of every client's priorities.",
+        "I'm Anne, and I have worked in real estate for 27 years. Having lived in several countries, I know from personal experience the challenges of integrating into different cultures, including my own.<br /><br />At Coral Living, I guide each person in a close and personalised way, helping them find a house and truly feel at home.",
       'founders.constancaBio':
         'With deep knowledge of Cascais and Lisbon, Constança combines real estate judgement, process rigour, and a trusted network of local and international relationships built over years.',
       'founders.faqEyebrow': 'FREQUENTLY ASKED QUESTIONS',
@@ -868,7 +868,7 @@
       'founders.cta': 'Conhecer a nossa história',
       'founders.role': 'COFUNDADORA · CORAL LIVING',
       'founders.anneBio':
-        'Com um olhar atento à forma como cada pessoa habita um espaço e vive uma transição, a Anne traz proximidade, fluência cultural e uma compreensão cuidadosa das prioridades de cada cliente.',
+        'Sou a Anne e trabalho no setor imobiliário há 27 anos. Vivi em vários países e conheço, por experiência própria, os desafios de me integrar em diferentes culturas, incluindo a minha.<br /><br />Na Coral Living, acompanho cada pessoa de forma próxima e personalizada, ajudando-a a encontrar uma casa e a sentir-se em casa.',
       'founders.constancaBio':
         'Com profundo conhecimento de Cascais e Lisboa, a Constança alia critério imobiliário, rigor nos processos e uma rede sólida de relações locais e internacionais construída ao longo de anos.',
       'founders.faqEyebrow': 'PERGUNTAS FREQUENTES',
