@@ -428,6 +428,9 @@
       const ritual =
         guestRitualSelect?.value ||
         (lang === 'pt' ? 'Conversa Inicial' : 'Initial Conversation');
+      const ritualLabel =
+        guestRitualSelect?.options?.[guestRitualSelect.selectedIndex]?.textContent?.trim() ||
+        ritual;
       const submitBtn = sanctuaryForm.querySelector('button[type="submit"]');
 
       if (submitBtn) submitBtn.disabled = true;
@@ -440,17 +443,17 @@
         await submitCoralForm({
           Nome: guestName,
           Email: guestEmail,
-          Assunto: ritual,
+          Assunto: ritualLabel,
           Idioma: lang === 'pt' ? 'Português' : 'English',
           _replyto: guestEmail,
-          _subject: `Coral Living — Novo contacto: ${guestName} (${ritual})`,
+          _subject: `Coral Living — Novo contacto: ${guestName} (${ritualLabel})`,
         });
 
         if (formStatus) {
           formStatus.textContent =
             lang === 'pt'
-              ? `Obrigado, ${guestName}. Recebemos o seu pedido sobre ${ritual}. Entraremos em contacto consigo muito em breve.`
-              : `Thank you, ${guestName}. We have received your inquiry regarding ${ritual}. We will get in touch with you very soon.`;
+              ? `Obrigado, ${guestName}. Recebemos o seu pedido sobre ${ritualLabel}. Entraremos em contacto consigo muito em breve.`
+              : `Thank you, ${guestName}. We have received your inquiry regarding ${ritualLabel}. We will get in touch with you very soon.`;
         }
         sanctuaryForm.reset();
       } catch (err) {
