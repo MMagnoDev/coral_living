@@ -391,27 +391,43 @@
     }
   });
 
-  const FORM_ENDPOINT = 'https://formsubmit.co/ajax/geral@coralliving.pt';
+  const WEB3FORMS_ENDPOINT = 'https://api.web3forms.com/submit';
+  const WEB3FORMS_ACCESS_KEY = '60061638-5747-4488-8f2e-1485aea17456';
 
   async function submitCoralForm(payload) {
-    const response = await fetch(FORM_ENDPOINT, {
-      method: 'POST',
-      headers: {
-        'Content-Type': 'application/json',
-        Accept: 'application/json',
-      },
-      body: JSON.stringify({
-        ...payload,
-        _template: 'table',
-        _captcha: 'false',
-      }),
-    });
-
-    const data = await response.json().catch(() => ({}));
-    if (!response.ok || data.success === 'false' || data.success === false) {
-      throw new Error(data.message || 'Submission failed');
+    if (!WEB3FORMS_ACCESS_KEY || WEB3FORMS_ACCESS_KEY === 'YOUR_WEB3FORMS_ACCESS_KEY') {
+      throw new Error('Web3Forms access key not configured');
     }
-    return data;
+
+    const controller = new AbortController();
+    const timeoutId = window.setTimeout(() => controller.abort(), 10000);
+
+    try {
+      const { _replyto, _subject, ...fields } = payload;
+      const response = await fetch(WEB3FORMS_ENDPOINT, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        signal: controller.signal,
+        body: JSON.stringify({
+          access_key: WEB3FORMS_ACCESS_KEY,
+          from_name: 'Coral Living Website',
+          subject: _subject || 'Coral Living — Novo contacto',
+          replyto: _replyto || fields.Email || '',
+          ...fields,
+        }),
+      });
+
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok || !data.success) {
+        throw new Error(data.message || 'Submission failed');
+      }
+      return data;
+    } finally {
+      window.clearTimeout(timeoutId);
+    }
   }
 
   window.coralSubmitForm = submitCoralForm;
