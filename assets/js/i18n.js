@@ -1,7 +1,3 @@
-/* ==========================================================================
-   CORAL LIVING — BILINGUAL I18N (EN default + PT-PT) & HEADER LAYOUT SWITCHER
-   ========================================================================== */
-
 (() => {
   'use strict';
 
@@ -976,7 +972,7 @@
       return saved;
     }
 
-    // Always open in English by default ("ABRIR SEMPRE EM INGLES")
+    // Default to English
     return 'en';
   }
 

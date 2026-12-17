@@ -1,7 +1,3 @@
-/* ==========================================================================
-   SERENIQUE — LENIS SMOOTH SCROLL, PARALLAX & INTERACTIVE RITUALS
-   ========================================================================== */
-
 (() => {
   'use strict';
 
@@ -9,9 +5,7 @@
     '(prefers-reduced-motion: reduce)'
   ).matches;
 
-  /* ------------------------------------------------------------------------
-     1. LENIS SMOOTH SCROLL INITIALIZATION
-     ------------------------------------------------------------------------ */
+  // LENIS SMOOTH SCROLL INITIALIZATION
   let lenis = null;
 
   if (typeof window.Lenis === 'function' && !prefersReducedMotion) {
@@ -26,9 +20,7 @@
     });
   }
 
-  /* ------------------------------------------------------------------------
-     2. HERO ENTRANCE REVEAL
-     ------------------------------------------------------------------------ */
+  // HERO ENTRANCE REVEAL
   const heroLines = document.querySelectorAll('[data-hero-line]');
   const heroAside = document.querySelector('[data-hero-aside]');
 
@@ -42,9 +34,7 @@
     }
   });
 
-  /* ------------------------------------------------------------------------
-     3. SCROLL PROGRESS BAR, HEADER STATE & PARALLAX LOOP
-     ------------------------------------------------------------------------ */
+  // SCROLL PROGRESS BAR, HEADER STATE & PARALLAX LOOP
   const progressBar = document.getElementById('scrollProgressBar');
   const siteHeader = document.getElementById('siteHeader');
   const heroSection = document.querySelector('.hero, .subpage-hero');
@@ -62,7 +52,7 @@
       progressBar.style.transform = `scaleX(${ratio})`;
     }
 
-    // Header surface transition once past hero fold
+    // Header state on scroll
     if (siteHeader && heroSection) {
       const heroThreshold = heroSection.offsetHeight * 0.78;
       siteHeader.classList.toggle('is-scrolled', scrollY > heroThreshold);
@@ -72,7 +62,7 @@
 
     const vh = window.innerHeight;
 
-    // Full-bleed background parallax (Hero + Mid-Page Banner)
+    // Background parallax
     for (const el of parallaxLayers) {
       const speed = parseFloat(el.dataset.parallax || '0');
       const parent = el.parentElement;
@@ -84,7 +74,7 @@
       el.style.transform = `translate3d(0, ${translateY.toFixed(2)}px, 0)`;
     }
 
-    // Subtle editorial card depth parallax (Section 2 staggered images)
+    // Card parallax
     if (window.innerWidth > 768) {
       for (const box of parallaxBoxes) {
         const speed = parseFloat(box.dataset.parallaxBox || '0');
@@ -106,9 +96,7 @@
   }
   window.requestAnimationFrame(raf);
 
-  /* ------------------------------------------------------------------------
-     4. INTERSECTION OBSERVER — REVEALS & METRIC COUNTERS
-     ------------------------------------------------------------------------ */
+  // INTERSECTION OBSERVER — REVEALS & METRIC COUNTERS
   const revealItems = document.querySelectorAll('[data-reveal]');
 
   if ('IntersectionObserver' in window && !prefersReducedMotion) {
@@ -138,7 +126,7 @@
     revealItems.forEach((item) => item.classList.add('is-revealed'));
   }
 
-  // Animated Stat Counters (94%, 97%)
+  // Stat counters
   const countUpEls = document.querySelectorAll('.count-up');
 
   function animateCounter(el) {
@@ -176,9 +164,7 @@
     countUpEls.forEach((el) => counterObserver.observe(el));
   }
 
-  /* ------------------------------------------------------------------------
-     5. SMOOTH ANCHOR NAVIGATION VIA LENIS
-     ------------------------------------------------------------------------ */
+  // SMOOTH ANCHOR NAVIGATION VIA LENIS
   document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
     anchor.addEventListener('click', (e) => {
       const href = anchor.getAttribute('href');
@@ -200,9 +186,7 @@
     });
   });
 
-  /* ------------------------------------------------------------------------
-     6. SERVICES ACCORDION (Row 2 open by default)
-     ------------------------------------------------------------------------ */
+  // SERVICES ACCORDION (Row 2 open by default)
   const serviceItems = document.querySelectorAll('[data-service-item]');
 
   serviceItems.forEach((item) => {
@@ -236,9 +220,7 @@
     if (toggleBtn) toggleBtn.addEventListener('click', handleToggle);
   });
 
-  /* ------------------------------------------------------------------------
-     7. TESTIMONIAL CAROUSEL
-     ------------------------------------------------------------------------ */
+  // TESTIMONIAL CAROUSEL
   const testimonials = [
     {
       quote:
@@ -292,9 +274,7 @@
     );
   }
 
-  /* ------------------------------------------------------------------------
-     8. FAQ ACCORDION
-     ------------------------------------------------------------------------ */
+  // FAQ ACCORDION
   const faqItems = document.querySelectorAll('[data-faq-item]');
 
   faqItems.forEach((item) => {
@@ -321,9 +301,7 @@
     });
   });
 
-  /* ------------------------------------------------------------------------
-     9. MOBILE MENU & PRIVATE SANCTUARY MODAL
-     ------------------------------------------------------------------------ */
+  // MOBILE MENU & PRIVATE SANCTUARY MODAL
   const mobileMenuToggle = document.getElementById('mobileMenuToggle');
   const mobileDrawer = document.getElementById('mobileDrawer');
 
@@ -485,9 +463,7 @@
     });
   }
 
-  /* ------------------------------------------------------------------------
-     10. COLLECTION CATEGORY FILTER (collection.html)
-     ------------------------------------------------------------------------ */
+  // COLLECTION CATEGORY FILTER (collection.html)
   const filterPills = document.querySelectorAll('[data-filter]');
   const collectionCards = document.querySelectorAll('[data-category]');
 
